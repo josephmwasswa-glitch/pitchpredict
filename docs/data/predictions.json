@@ -2,7 +2,7 @@
   "date": "2026-11-28",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-11-28T18:41:02.705016+03:00",
+  "generatedAt": "2026-11-29T00:39:38.761594+03:00",
   "predictionCount": 35,
   "fixtures": [
     {
@@ -730,6 +730,13 @@
       "fixtureId": null,
       "home": "Malawi Women",
       "away": "Albania Women",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Xinfeng Team",
+      "away": "Nankang Team",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2231,13 +2238,6 @@
     },
     {
       "fixtureId": null,
-      "home": "SC Poltava B",
-      "away": "Karbon Cherkasy",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Lokomotiv Plovdiv",
       "away": "Spartak Varna",
       "status": "insufficient_history",
@@ -2336,13 +2336,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Rukinzo FC",
-      "away": "Never Give Up Academy",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "FC Kobenhavn U19",
       "away": "Horsens U19",
       "status": "insufficient_history",
@@ -2434,6 +2427,13 @@
     },
     {
       "fixtureId": null,
+      "home": "Quy Nhon United",
+      "away": "Khatoco Khanh Hoa",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Botafogo - RJ",
       "away": "Bahia - BA",
       "status": "insufficient_history",
@@ -2450,13 +2450,6 @@
       "fixtureId": null,
       "home": "Dragones de Oaxaca",
       "away": "Calor de San Pedro",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "La Tribu de Cd. Juarez",
-      "away": "Mineros de Fresnillo",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2612,6 +2605,13 @@
       "fixtureId": null,
       "home": "Instituto de Córdoba",
       "away": "River Plate",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "La Tribu de Cd. Juarez",
+      "away": "Mineros de Fresnillo",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },

@@ -2,7 +2,7 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-11-28T15:41:13.158859+00:00",
+  "generatedAt": "2026-11-28T21:39:45.339703+00:00",
   "completedMatches": 6842,
   "teamCount": 6680,
   "teams": {
@@ -3199,6 +3199,50 @@
           "ga": 4,
           "venue": "away",
           "date": "2026-11-28T07:00:00+00:00"
+        }
+      ]
+    },
+    "Xinfeng Team": {
+      "matches": [
+        {
+          "gf": 7,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-28T07:00:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-08T07:00:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-10-25T07:00:00+00:00"
+        }
+      ]
+    },
+    "Nankang Team": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 7,
+          "venue": "away",
+          "date": "2026-11-28T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-11-08T07:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-01T07:00:00+00:00"
         }
       ]
     },
@@ -9143,44 +9187,6 @@
           "ga": 3,
           "venue": "away",
           "date": "2026-11-28T11:00:00+00:00"
-        }
-      ]
-    },
-    "Rukinzo FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-28T11:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-04T11:00:00+00:00"
-        }
-      ]
-    },
-    "Never Give Up Academy": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-28T11:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-13T13:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-04T13:00:00+00:00"
         }
       ]
     },
@@ -79644,6 +79650,22 @@
         }
       ]
     },
+    "Never Give Up Academy": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-13T13:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-04T13:00:00+00:00"
+        }
+      ]
+    },
     "AS Fortuna Mfou": {
       "matches": [
         {
@@ -90730,22 +90752,6 @@
         }
       ]
     },
-    "Xinfeng Team": {
-      "matches": [
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-08T07:00:00+00:00"
-        },
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-10-25T07:00:00+00:00"
-        }
-      ]
-    },
     "Anyuan Team": {
       "matches": [
         {
@@ -90785,22 +90791,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-10-25T07:00:00+00:00"
-        }
-      ]
-    },
-    "Nankang Team": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-11-08T07:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-01T07:00:00+00:00"
         }
       ]
     },
@@ -97125,6 +97115,16 @@
           "ga": 3,
           "venue": "away",
           "date": "2026-11-04T10:45:00+00:00"
+        }
+      ]
+    },
+    "Rukinzo FC": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-04T11:00:00+00:00"
         }
       ]
     },
@@ -108932,6 +108932,10 @@
       "goals_per_team": 3.5,
       "home_factor": 1.25
     },
+    "Ganzhou City Football Super League": {
+      "goals_per_team": 2.0,
+      "home_factor": 1.25
+    },
     "Ethiopia HL W": {
       "goals_per_team": 1.205,
       "home_factor": 0.85
@@ -109152,10 +109156,6 @@
       "goals_per_team": 2.75,
       "home_factor": 0.85
     },
-    "Burundi Premier League": {
-      "goals_per_team": 1.357,
-      "home_factor": 1.25
-    },
     "Danish U19 Youth League": {
       "goals_per_team": 2.2,
       "home_factor": 1.25
@@ -109363,6 +109363,10 @@
     "Qatar Stars League": {
       "goals_per_team": 1.5,
       "home_factor": 1.0
+    },
+    "Burundi Premier League": {
+      "goals_per_team": 1.346,
+      "home_factor": 1.25
     },
     "Tanzanian Premier League": {
       "goals_per_team": 1.192,
@@ -110738,10 +110742,6 @@
     },
     "Addis City Cup": {
       "goals_per_team": 1.125,
-      "home_factor": 1.25
-    },
-    "Ganzhou City Football Super League": {
-      "goals_per_team": 1.917,
       "home_factor": 1.25
     },
     "Czech Fourth Division": {
