@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-11-29T18:39:33.629465+03:00",
+  "generatedAt": "2026-11-30T00:41:40.521578+03:00",
   "predictionCount": 45,
   "fixtures": [
     {
@@ -2167,27 +2167,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Ahal FK",
-      "away": "HTTU Asgabat FK",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Altyn Asyr FC",
-      "away": "Nebitçi FT",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Merw BSFK",
-      "away": "Sagadam FK",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "SK Slavia Praha B",
       "away": "FK Arsenal Česká Lípa",
       "status": "insufficient_history",
@@ -2352,6 +2331,13 @@
       "fixtureId": null,
       "home": "FC Orenburg",
       "away": "Rodina Moscow",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Carl Zeiss Jena U19",
+      "away": "Hallescher FC U19",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2803,13 +2789,6 @@
     },
     {
       "fixtureId": null,
-      "home": "SC Poltava",
-      "away": "Fenix Mariupol",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Shamakhi FK",
       "away": "FK Gilan Gabala",
       "status": "insufficient_history",
@@ -2833,6 +2812,27 @@
       "fixtureId": null,
       "home": "Shabana FC",
       "away": "Ulinzi Stars Nakuru",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Ellas Syrou",
+      "away": "AEL Larisa",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "AD Torrejon CF",
+      "away": "Leganes B",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "CP Parla Escuela",
+      "away": "Las Rozas",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
