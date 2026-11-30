@@ -2,8 +2,8 @@
   "date": "2026-11-30",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-11-30T07:01:41.460854+03:00",
-  "predictionCount": 3,
+  "generatedAt": "2026-11-30T13:16:21.092489+03:00",
+  "predictionCount": 4,
   "fixtures": [
     {
       "fixtureId": null,
@@ -16,6 +16,56 @@
       "fixtureId": null,
       "home": "Real Bengaluru",
       "away": "FC United Stars",
+      "status": "model_ready",
+      "model": "ConC Poisson v1",
+      "sample": {
+        "homeTeamMatches": 8,
+        "awayTeamMatches": 5
+      },
+      "expectedGoals": {
+        "home": 3.17,
+        "away": 1.07
+      },
+      "probabilities": {
+        "1": 78.1,
+        "X": 12.5,
+        "2": 9.3,
+        "1X": 90.7,
+        "X2": 21.9,
+        "12": 87.5,
+        "BTTS Yes": 63.0,
+        "BTTS No": 37.0,
+        "Over 1.5": 92.4,
+        "Under 1.5": 7.6,
+        "Over 2.5": 79.4,
+        "Under 2.5": 20.6,
+        "1 + Over 2.5": 66.3,
+        "2 + Over 2.5": 6.9,
+        "1X + Over 2.5": 72.4,
+        "X2 + Over 2.5": 13.1,
+        "1X + Over 1.5": 84.6,
+        "X2 + Over 1.5": 18.9,
+        "BTTS + Over 2.5": 58.1,
+        "Home win + BTTS": 45.4,
+        "Away win + BTTS": 6.5,
+        "1X + BTTS": 56.5,
+        "X2 + BTTS": 17.6
+      },
+      "topProbabilityMarket": "Over 1.5",
+      "topProbability": 92.4,
+      "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
+    },
+    {
+      "fixtureId": null,
+      "home": "Pathumthani University U21",
+      "away": "Dhurakij Pundit University U21",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Team 23xmvkhx7e2qg8n",
+      "away": "Dhurakij Pundit University U21",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -35,45 +85,52 @@
     },
     {
       "fixtureId": null,
+      "home": "Waves FC",
+      "away": "Mumbai Ultras FC",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Technico FF",
       "away": "FC Bengaluru United",
       "status": "model_ready",
       "model": "ConC Poisson v1",
       "sample": {
-        "homeTeamMatches": 8,
-        "awayTeamMatches": 7
+        "homeTeamMatches": 9,
+        "awayTeamMatches": 8
       },
       "expectedGoals": {
-        "home": 1.38,
-        "away": 4.17
+        "home": 1.17,
+        "away": 4.5
       },
       "probabilities": {
-        "1": 7.3,
-        "X": 9.0,
-        "2": 83.6,
-        "1X": 16.4,
-        "X2": 92.7,
-        "12": 91.0,
-        "BTTS Yes": 73.5,
-        "BTTS No": 26.5,
-        "Over 1.5": 97.4,
-        "Under 1.5": 2.6,
-        "Over 2.5": 91.2,
-        "Under 2.5": 8.8,
-        "1 + Over 2.5": 6.4,
-        "2 + Over 2.5": 78.5,
-        "1X + Over 2.5": 12.8,
-        "X2 + Over 2.5": 84.8,
-        "1X + Over 1.5": 15.4,
-        "X2 + Over 1.5": 90.6,
-        "BTTS + Over 2.5": 71.2,
-        "Home win + BTTS": 6.2,
-        "Away win + BTTS": 58.7,
-        "1X + BTTS": 14.8,
-        "X2 + BTTS": 67.4
+        "1": 4.5,
+        "X": 6.8,
+        "2": 88.7,
+        "1X": 11.3,
+        "X2": 95.5,
+        "12": 93.2,
+        "BTTS Yes": 68.2,
+        "BTTS No": 31.8,
+        "Over 1.5": 97.6,
+        "Under 1.5": 2.4,
+        "Over 2.5": 91.8,
+        "Under 2.5": 8.2,
+        "1 + Over 2.5": 3.9,
+        "2 + Over 2.5": 83.4,
+        "1X + Over 2.5": 8.4,
+        "X2 + Over 2.5": 87.9,
+        "1X + Over 1.5": 10.6,
+        "X2 + Over 1.5": 93.5,
+        "BTTS + Over 2.5": 66.3,
+        "Home win + BTTS": 3.7,
+        "Away win + BTTS": 58.0,
+        "1X + BTTS": 10.2,
+        "X2 + BTTS": 64.4
       },
       "topProbabilityMarket": "Over 1.5",
-      "topProbability": 97.4,
+      "topProbability": 97.6,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -85,22 +142,15 @@
     },
     {
       "fixtureId": null,
+      "home": "Persipani Paniai",
+      "away": "Donggala United",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Wales U19 Women",
       "away": "Israel Women U19",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Persiku Kudus",
-      "away": "PSMS Medan",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Persika Karanganyar",
-      "away": "Putra Sang Fajar",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -129,6 +179,20 @@
       "fixtureId": null,
       "home": "Persibangga Purbalingga",
       "away": "Persiba Bantul",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Persiku Kudus",
+      "away": "PSMS Medan",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Persika Karanganyar",
+      "away": "Putra Sang Fajar",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -169,6 +233,20 @@
     },
     {
       "fixtureId": null,
+      "home": "BEA Mountain II",
+      "away": "Bain United",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Greece U19 Women",
+      "away": "Kosovo U19 Women",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Ahrobiznes Volochysk",
       "away": "Kolos Kovalivka II",
       "status": "insufficient_history",
@@ -197,13 +275,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Greece U19 Women",
-      "away": "Kosovo U19 Women",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Spitfire",
       "away": "Kabati Youth",
       "status": "insufficient_history",
@@ -227,36 +298,36 @@
         "awayTeamMatches": 9
       },
       "expectedGoals": {
-        "home": 1.08,
-        "away": 1.83
+        "home": 0.97,
+        "away": 1.91
       },
       "probabilities": {
-        "1": 22.1,
-        "X": 22.8,
-        "2": 55.1,
-        "1X": 44.9,
-        "X2": 77.9,
-        "12": 77.2,
-        "BTTS Yes": 55.4,
-        "BTTS No": 44.6,
-        "Over 1.5": 78.7,
-        "Under 1.5": 21.3,
-        "Over 2.5": 55.6,
-        "Under 2.5": 44.4,
-        "1 + Over 2.5": 13.1,
-        "2 + Over 2.5": 35.9,
-        "1X + Over 2.5": 19.7,
-        "X2 + Over 2.5": 42.6,
-        "1X + Over 1.5": 33.6,
-        "X2 + Over 1.5": 62.5,
-        "BTTS + Over 2.5": 44.6,
-        "Home win + BTTS": 11.5,
-        "Away win + BTTS": 26.5,
-        "1X + BTTS": 28.9,
-        "X2 + BTTS": 43.8
+        "1": 18.7,
+        "X": 21.9,
+        "2": 59.3,
+        "1X": 40.7,
+        "X2": 81.3,
+        "12": 78.1,
+        "BTTS Yes": 53.0,
+        "BTTS No": 47.0,
+        "Over 1.5": 78.3,
+        "Under 1.5": 21.7,
+        "Over 2.5": 55.0,
+        "Under 2.5": 45.0,
+        "1 + Over 2.5": 10.6,
+        "2 + Over 2.5": 38.4,
+        "1X + Over 2.5": 16.6,
+        "X2 + Over 2.5": 44.4,
+        "1X + Over 1.5": 29.6,
+        "X2 + Over 1.5": 65.0,
+        "BTTS + Over 2.5": 42.6,
+        "Home win + BTTS": 9.5,
+        "Away win + BTTS": 27.1,
+        "1X + BTTS": 25.9,
+        "X2 + BTTS": 43.4
       },
-      "topProbabilityMarket": "Over 1.5",
-      "topProbability": 78.7,
+      "topProbabilityMarket": "X2",
+      "topProbability": 81.3,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -465,7 +536,7 @@
     {
       "fixtureId": null,
       "home": "Naivas FC",
-      "away": "Team 2y8m4zh1l21ql07",
+      "away": "BB FC",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -492,15 +563,8 @@
     },
     {
       "fixtureId": null,
-      "home": "FK Chernomorets 1919 Burgas",
-      "away": "Lokomotiv Gorna Oryahovitsa",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "CSKA Sofia B",
-      "away": "Vihren Sandanski",
+      "home": "Al Hilal U21",
+      "away": "Al Wahda Abu Dhabi Reserves",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -543,6 +607,20 @@
       "fixtureId": null,
       "home": "Marek Dupnitza",
       "away": "Fratria",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "FK Chernomorets 1919 Burgas",
+      "away": "Lokomotiv Gorna Oryahovitsa",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "CSKA Sofia B",
+      "away": "Vihren Sandanski",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -634,13 +712,6 @@
       "fixtureId": null,
       "home": "Sfax Railways",
       "away": "US Tataouine",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "AS Gabes",
-      "away": "E. M. Mahdia",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -767,7 +838,7 @@
     {
       "fixtureId": null,
       "home": "Yeka Sub City FC",
-      "away": "Team dj2ryoh28wnq1zp",
+      "away": "Melka Nono",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -775,6 +846,20 @@
       "fixtureId": null,
       "home": "Discoveries SA",
       "away": "Paynesville",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "RC Bobo Dioulasso",
+      "away": "ASEC Koudougou",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Al Nawair",
+      "away": "Al Ittihad (SYR)",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -789,6 +874,13 @@
       "fixtureId": null,
       "home": "Hay Al Wadi SC",
       "away": "Al Ahli El Obeid Club",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "AS Gabes",
+      "away": "E. M. Mahdia",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -934,6 +1026,13 @@
     },
     {
       "fixtureId": null,
+      "home": "Vitoria U20 Women",
+      "away": "Criciuma U20 (W)",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "FK Septemvri Sofia",
       "away": "Levski Sofia",
       "status": "insufficient_history",
@@ -1032,6 +1131,13 @@
     },
     {
       "fixtureId": null,
+      "home": "Al Najma Reserves",
+      "away": "Damac FC U21",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Al-Orubah U21",
       "away": "Al Tadamon U21",
       "status": "insufficient_history",
@@ -1062,13 +1168,6 @@
       "fixtureId": null,
       "home": "Tekstilshchik Ivanovo",
       "away": "Yenisey Krasnoyarsk",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "FC Hebar Pazardzhik",
-      "away": "Beroe Stara Zagora",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -1123,6 +1222,13 @@
     },
     {
       "fixtureId": null,
+      "home": "FC Hebar Pazardzhik",
+      "away": "Beroe Stara Zagora",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Al Wehda Mecca",
       "away": "Al Najma(KSA)",
       "status": "insufficient_history",
@@ -1153,6 +1259,13 @@
       "fixtureId": null,
       "home": "Spain U17",
       "away": "Uzbekistan U17",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "9 Athletic FC",
+      "away": "Sahel FC",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -1410,78 +1523,8 @@
     },
     {
       "fixtureId": null,
-      "home": "Maccabi Netanya",
-      "away": "Hapoel Beer Sheva",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Netherlands U23 Women",
-      "away": "Sweden U23 Women",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Tzofi Haifa",
-      "away": "Hapoel Bnei Arrara Ara",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Blackburn Rovers U21",
-      "away": "Arsenal U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Everton U21",
-      "away": "Leeds United U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Leicester City U21",
-      "away": "Aston Villa U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Wolverhampton U21",
-      "away": "Middlesbrough U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Bournemouth AFC U21",
-      "away": "Reading U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Newcastle U21",
-      "away": "Brentford U21",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Francs Borains U21",
-      "away": "FC Liege Reserves",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "England U23 Women",
-      "away": "Belgium Women U23",
+      "home": "Palmeiras U20 (W)",
+      "away": "Flamengo RJ  U20 Women",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
