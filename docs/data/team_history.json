@@ -2,7 +2,7 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-02T16:58:51.767239+00:00",
+  "generatedAt": "2026-12-02T22:44:16.575335+00:00",
   "completedMatches": 6842,
   "teamCount": 6687,
   "teams": {
@@ -3678,7 +3678,7 @@
           "gf": 4,
           "ga": 1,
           "venue": "home",
-          "date": "2026-12-02T11:10:00+00:00"
+          "date": "2026-12-02T11:20:00+00:00"
         }
       ]
     },
@@ -3688,7 +3688,7 @@
           "gf": 1,
           "ga": 4,
           "venue": "away",
-          "date": "2026-12-02T11:10:00+00:00"
+          "date": "2026-12-02T11:20:00+00:00"
         }
       ]
     },
@@ -6950,50 +6950,6 @@
         }
       ]
     },
-    "Al Ittihad Misurata": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-02T13:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-23T15:00:00+00:00"
-        }
-      ]
-    },
-    "Al Bashayir SC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-02T13:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-27T14:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-11-20T14:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-03T17:00:00+00:00"
-        }
-      ]
-    },
     "AlbinoLeffe Youth": {
       "matches": [
         {
@@ -7055,58 +7011,6 @@
           "ga": 6,
           "venue": "away",
           "date": "2026-12-02T13:30:00+00:00"
-        }
-      ]
-    },
-    "The Bees FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-02T13:30:00+00:00"
-        }
-      ]
-    },
-    "JDR Stars": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-02T13:30:00+00:00"
-        }
-      ]
-    },
-    "Upington City": {
-      "matches": [
-        {
-          "gf": 11,
-          "ga": 12,
-          "venue": "home",
-          "date": "2026-12-02T13:30:00+00:00"
-        }
-      ]
-    },
-    "Pretoria University": {
-      "matches": [
-        {
-          "gf": 12,
-          "ga": 11,
-          "venue": "away",
-          "date": "2026-12-02T13:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-27T14:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-20T13:30:00+00:00"
         }
       ]
     },
@@ -7179,6 +7083,70 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-12-02T13:30:00+00:00"
+        }
+      ]
+    },
+    "The Bees FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T13:40:00+00:00"
+        }
+      ]
+    },
+    "JDR Stars": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T13:40:00+00:00"
+        }
+      ]
+    },
+    "Al Ittihad Misurata": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T13:45:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-11-23T15:00:00+00:00"
+        }
+      ]
+    },
+    "Al Bashayir SC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T13:45:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-27T14:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-11-20T14:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-03T17:00:00+00:00"
         }
       ]
     },
@@ -7328,47 +7296,35 @@
         }
       ]
     },
-    "Arsenal Dzerzhinsk": {
+    "Upington City": {
       "matches": [
         {
-          "gf": 1,
-          "ga": 0,
+          "gf": 11,
+          "ga": 12,
           "venue": "home",
           "date": "2026-12-02T14:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-11-28T10:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-06T15:00:00+00:00"
         }
       ]
     },
-    "Slutsksakhar Slutsk": {
+    "Pretoria University": {
       "matches": [
         {
-          "gf": 0,
-          "ga": 1,
+          "gf": 12,
+          "ga": 11,
           "venue": "away",
           "date": "2026-12-02T14:00:00+00:00"
         },
         {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-14T11:00:00+00:00"
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-27T14:00:00+00:00"
         },
         {
           "gf": 1,
-          "ga": 0,
+          "ga": 2,
           "venue": "away",
-          "date": "2026-11-07T10:00:00+00:00"
+          "date": "2026-11-20T13:30:00+00:00"
         }
       ]
     },
@@ -7413,6 +7369,68 @@
           "ga": 6,
           "venue": "home",
           "date": "2026-11-26T14:00:00+00:00"
+        }
+      ]
+    },
+    "Qatar U23": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T14:15:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-26T16:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-12T08:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-10T08:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-11-05T14:15:00+00:00"
+        }
+      ]
+    },
+    "Al Kharaitiyat": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T14:15:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-25T14:15:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-05T16:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-10-29T14:15:00+00:00"
         }
       ]
     },
@@ -37806,6 +37824,22 @@
         }
       ]
     },
+    "Arsenal Dzerzhinsk": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-11-28T10:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-06T15:00:00+00:00"
+        }
+      ]
+    },
     "Atakas Hatayspor": {
       "matches": [
         {
@@ -49348,34 +49382,6 @@
         }
       ]
     },
-    "Qatar U23": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-26T16:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-12T08:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-10T08:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-05T14:15:00+00:00"
-        }
-      ]
-    },
     "FA 2000": {
       "matches": [
         {
@@ -53455,28 +53461,6 @@
           "ga": 4,
           "venue": "home",
           "date": "2026-11-05T17:15:00+00:00"
-        }
-      ]
-    },
-    "Al Kharaitiyat": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-25T14:15:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-05T16:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-10-29T14:15:00+00:00"
         }
       ]
     },
@@ -86118,6 +86102,22 @@
         }
       ]
     },
+    "Slutsksakhar Slutsk": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-14T11:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-07T10:00:00+00:00"
+        }
+      ]
+    },
     "Shakhtyor Soligorsk": {
       "matches": [
         {
@@ -109100,10 +109100,6 @@
       "goals_per_team": 2.175,
       "home_factor": 1.25
     },
-    "Libyan Premier League": {
-      "goals_per_team": 1.5,
-      "home_factor": 1.25
-    },
     "Italian Primavera Cup": {
       "goals_per_team": 3.938,
       "home_factor": 1.25
@@ -109114,6 +109110,10 @@
     },
     "Italian Serie D": {
       "goals_per_team": 1.125,
+      "home_factor": 1.25
+    },
+    "Libyan Premier League": {
+      "goals_per_team": 1.5,
       "home_factor": 1.25
     },
     "Portuguese U23 League": {
@@ -109128,9 +109128,9 @@
       "goals_per_team": 1.417,
       "home_factor": 1.25
     },
-    "Belarusian Premier League": {
-      "goals_per_team": 1.375,
-      "home_factor": 1.0
+    "Qatar League 2": {
+      "goals_per_team": 1.312,
+      "home_factor": 0.85
     },
     "Aruba Division Di Honor": {
       "goals_per_team": 1.972,
@@ -109271,10 +109271,6 @@
     "Israel Youth Cup": {
       "goals_per_team": 1.5,
       "home_factor": 1.08
-    },
-    "Qatar League 2": {
-      "goals_per_team": 1.4,
-      "home_factor": 0.85
     },
     "Kuwaiti Premier League": {
       "goals_per_team": 1.833,
@@ -109679,6 +109675,10 @@
     "German Bundesliga 5": {
       "goals_per_team": 1.6,
       "home_factor": 1.25
+    },
+    "Belarusian Premier League": {
+      "goals_per_team": 1.433,
+      "home_factor": 0.955
     },
     "Turkish Second League": {
       "goals_per_team": 1.55,

@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-12-02T19:58:40.586758+03:00",
+  "generatedAt": "2026-12-03T01:44:05.021592+03:00",
   "predictionCount": 6,
   "fixtures": [
     {
@@ -509,13 +509,6 @@
       "fixtureId": null,
       "home": "Silivrispor",
       "away": "Bursaspor",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Guarani Asuncion Reserves",
-      "away": "Sportivo Trinidense Reserves",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -1398,13 +1391,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Al Ittihad Misurata",
-      "away": "Al Bashayir SC",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "AlbinoLeffe Youth",
       "away": "Pro Vercelli U20",
       "status": "insufficient_history",
@@ -1414,6 +1400,20 @@
       "fixtureId": null,
       "home": "Magesi",
       "away": "Hope FC",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Sampdoria U19",
+      "away": "Renate AC U19",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "AC Milan U20",
+      "away": "Como U19",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -1449,6 +1449,13 @@
       "fixtureId": null,
       "home": "Central FC",
       "away": "Point Fortin FC",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Sporting San Jose U20",
+      "away": "Cartagines U20",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
