@@ -2,9 +2,9 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-02T05:00:19.094561+00:00",
-  "completedMatches": 6659,
-  "teamCount": 6574,
+  "generatedAt": "2026-12-02T11:11:54.208918+00:00",
+  "completedMatches": 6691,
+  "teamCount": 6597,
   "teams": {
     "Portmore United": {
       "matches": [
@@ -75,6 +75,70 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-12-02T00:00:00+00:00"
+        }
+      ]
+    },
+    "Real Potosi": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T00:30:00+00:00"
+        },
+        {
+          "gf": 5,
+          "ga": 5,
+          "venue": "home",
+          "date": "2026-11-12T23:00:00+00:00"
+        }
+      ]
+    },
+    "Universitario De Vinto": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T00:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-23T21:15:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-10T00:30:00+00:00"
+        }
+      ]
+    },
+    "Club Sure": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-02T01:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-14T01:10:00+00:00"
+        }
+      ]
+    },
+    "Caja Oblatos CFD II": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T01:00:00+00:00"
         }
       ]
     },
@@ -178,28 +242,14 @@
         }
       ]
     },
-    "Team ednm9whe1jyryox": {
+    "Shandong Taiyao": {
       "matches": [
         {
           "gf": 0,
           "ga": 6,
           "venue": "home",
           "date": "2026-12-02T02:00:00+00:00"
-        }
-      ]
-    },
-    "Team 965mkyhzpjvr1ge": {
-      "matches": [
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-02T02:00:00+00:00"
-        }
-      ]
-    },
-    "Team y39mp1h97x2mojx": {
-      "matches": [
+        },
         {
           "gf": 0,
           "ga": 0,
@@ -208,8 +258,46 @@
         }
       ]
     },
-    "Team k82rekh1l55repz": {
+    "Jiangsu Xuanyuan": {
       "matches": [
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T02:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T02:00:00+00:00"
+        }
+      ]
+    },
+    "Yangjiang Zhaixing": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T02:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T02:00:00+00:00"
+        }
+      ]
+    },
+    "Nantong Luohua": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T02:00:00+00:00"
+        },
         {
           "gf": 0,
           "ga": 0,
@@ -298,13 +386,19 @@
         }
       ]
     },
-    "Team 2y8m4zh1ll1ql07": {
+    "Hachinohe Gakuin University": {
       "matches": [
         {
           "gf": 1,
           "ga": 4,
           "venue": "away",
           "date": "2026-12-02T02:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-01T05:00:00+00:00"
         }
       ]
     },
@@ -413,6 +507,12 @@
           "date": "2026-12-02T02:30:00+00:00"
         },
         {
+          "gf": 9,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T02:30:00+00:00"
+        },
+        {
           "gf": 2,
           "ga": 2,
           "venue": "home",
@@ -447,6 +547,990 @@
           "ga": 3,
           "venue": "away",
           "date": "2026-12-02T02:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-02T02:30:00+00:00"
+        }
+      ]
+    },
+    "Team 965mkyhgll7r1ge": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T02:30:00+00:00"
+        }
+      ]
+    },
+    "Team ednm9whd888ryox": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 9,
+          "venue": "away",
+          "date": "2026-12-02T02:30:00+00:00"
+        }
+      ]
+    },
+    "United SC U21": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-23T05:05:00+00:00"
+        }
+      ]
+    },
+    "One Foundation U21": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-26T05:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-26T05:00:00+00:00"
+        }
+      ]
+    },
+    "Adamas United SA U21": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Bidhannagar MSA U21": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-26T05:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-26T05:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-23T05:05:00+00:00"
+        }
+      ]
+    },
+    "NIFS Kanoya FC": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-01T05:00:00+00:00"
+        }
+      ]
+    },
+    "Sendai University": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-01T02:00:00+00:00"
+        }
+      ]
+    },
+    "Sapporo University": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-01T05:00:00+00:00"
+        }
+      ]
+    },
+    "International Pacific University": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-01T02:00:00+00:00"
+        }
+      ]
+    },
+    "Nihon University": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Nippon Bunri University": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Kyoto Sangyo University": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Tsukuba University": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Kokushikan University FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Meiji University": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Ryutsu Keizai University": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Tokai Gakuen University": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        }
+      ]
+    },
+    "Matsumoto University": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-01T05:00:00+00:00"
+        }
+      ]
+    },
+    "Fukuoka University": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-01T01:55:00+00:00"
+        }
+      ]
+    },
+    "Bangalore City": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-02T05:25:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-27T05:25:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-17T07:55:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-12T05:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-05T08:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-02T05:25:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-10-29T05:30:00+00:00"
+        }
+      ]
+    },
+    "Bangalore United FC": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T05:25:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-27T02:50:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-11-24T08:00:00+00:00"
+        }
+      ]
+    },
+    "Shenzhen University": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Preschool Normal College in Maoming": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T05:30:00+00:00"
+        }
+      ]
+    },
+    "Suqian Chuwang": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-02T06:30:00+00:00"
+        }
+      ]
+    },
+    "Fujian Nanqiang": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T06:30:00+00:00"
+        }
+      ]
+    },
+    "Huaian Qingnian": {
+      "matches": [
+        {
+          "gf": 7,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T06:30:00+00:00"
+        }
+      ]
+    },
+    "Chongqing Pannikesi": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 7,
+          "venue": "away",
+          "date": "2026-12-02T06:30:00+00:00"
+        }
+      ]
+    },
+    "Indian Air Force": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T06:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-26T09:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-23T09:30:00+00:00"
+        }
+      ]
+    },
+    "Tarun Sangha FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T06:30:00+00:00"
+        }
+      ]
+    },
+    "Manila Digger FC": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-28T11:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-18T12:00:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-04T12:30:00+00:00"
+        }
+      ]
+    },
+    "Valenzuela PB–Mendiola": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-11-22T07:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-08T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-11-04T09:45:00+00:00"
+        }
+      ]
+    },
+    "Addis Ketema FC W": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-28T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-23T08:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-18T07:00:00+00:00"
+        }
+      ]
+    },
+    "Kedus Giorgis Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-16T07:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-12T07:00:00+00:00"
+        }
+      ]
+    },
+    "Kickstart Karnataka FC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T07:55:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-28T06:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-11-21T02:40:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-19T08:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-16T08:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-12T05:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-09T03:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-07T03:00:00+00:00"
+        },
+        {
+          "gf": 5,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-05T03:00:00+00:00"
+        }
+      ]
+    },
+    "ASC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T07:55:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-27T10:25:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-24T08:00:00+00:00"
+        },
+        {
+          "gf": 5,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-12T10:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-03T05:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-10-29T10:30:00+00:00"
+        }
+      ]
+    },
+    "Hal FC": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-02T07:55:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-27T10:25:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-24T10:25:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-13T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-09T10:30:00+00:00"
+        }
+      ]
+    },
+    "Real Bengaluru": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T07:55:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-30T05:35:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-26T10:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-24T05:35:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-21T02:40:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-13T03:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-10T10:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-04T08:00:00+00:00"
+        }
+      ]
+    },
+    "Team x7lm7php44zm2wd": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T08:15:00+00:00"
+        }
+      ]
+    },
+    "Chheu Tom FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-02T08:15:00+00:00"
+        }
+      ]
+    },
+    "Lion King FC": {
+      "matches": [
+        {
+          "gf": 9,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T08:15:00+00:00"
+        }
+      ]
+    },
+    "Koh Kong": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 9,
+          "venue": "away",
+          "date": "2026-12-02T08:15:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-14T08:30:00+00:00"
+        }
+      ]
+    },
+    "Kandal United": {
+      "matches": [
+        {
+          "gf": 8,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T08:15:00+00:00"
+        }
+      ]
+    },
+    "Preah Sihanouk": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 8,
+          "venue": "away",
+          "date": "2026-12-02T08:15:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 6,
+          "venue": "away",
+          "date": "2026-11-14T08:30:00+00:00"
+        }
+      ]
+    },
+    "PSIM Yogyakarta": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 4,
+          "venue": "home",
+          "date": "2026-12-02T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-28T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-25T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-21T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-06T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-01T08:30:00+00:00"
+        }
+      ]
+    },
+    "Persikad Depok": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T08:30:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-04T09:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-01T08:30:00+00:00"
+        }
+      ]
+    },
+    "Indonesia Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-02T08:30:00+00:00"
+        }
+      ]
+    },
+    "Bhutan Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T08:30:00+00:00"
+        }
+      ]
+    },
+    "Australia Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T08:35:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-28T08:45:00+00:00"
+        }
+      ]
+    },
+    "Colombia Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T08:35:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-28T08:45:00+00:00"
+        }
+      ]
+    },
+    "PSGC Ciamis": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T09:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-11-29T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 6,
+          "venue": "away",
+          "date": "2026-11-04T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-10-31T08:30:00+00:00"
+        }
+      ]
+    },
+    "Garudayaksa FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T09:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-24T09:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-20T08:30:00+00:00"
+        }
+      ]
+    },
+    "Team 6ypq3nh1xxgmd7o": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-02T09:00:00+00:00"
+        }
+      ]
+    },
+    "Team pxwrxlhvdderyk0": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T09:00:00+00:00"
         }
       ]
     },
@@ -598,16 +1682,6 @@
         }
       ]
     },
-    "Fukuoka University": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-01T01:55:00+00:00"
-        }
-      ]
-    },
     "Chinese Taipei U15 Women": {
       "matches": [
         {
@@ -682,72 +1756,12 @@
         }
       ]
     },
-    "Sendai University": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-12-01T02:00:00+00:00"
-        }
-      ]
-    },
-    "International Pacific University": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-01T02:00:00+00:00"
-        }
-      ]
-    },
-    "Matsumoto University": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-01T05:00:00+00:00"
-        }
-      ]
-    },
     "Takamatsu University": {
       "matches": [
         {
           "gf": 1,
           "ga": 1,
           "venue": "away",
-          "date": "2026-12-01T05:00:00+00:00"
-        }
-      ]
-    },
-    "Sapporo University": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-01T05:00:00+00:00"
-        }
-      ]
-    },
-    "Hachinohe Gakuin University": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-01T05:00:00+00:00"
-        }
-      ]
-    },
-    "NIFS Kanoya FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
           "date": "2026-12-01T05:00:00+00:00"
         }
       ]
@@ -825,6 +1839,12 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-12-01T05:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-01T05:30:00+00:00"
         }
       ]
     },
@@ -833,16 +1853,6 @@
         {
           "gf": 2,
           "ga": 2,
-          "venue": "away",
-          "date": "2026-12-01T05:30:00+00:00"
-        }
-      ]
-    },
-    "Team l7oqdeh1770r510": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 1,
           "venue": "away",
           "date": "2026-12-01T05:30:00+00:00"
         }
@@ -4601,6 +5611,12 @@
     "Etoile du Congo": {
       "matches": [
         {
+          "gf": 0,
+          "ga": 4,
+          "venue": "home",
+          "date": "2026-12-01T14:00:00+00:00"
+        },
+        {
           "gf": 1,
           "ga": 2,
           "venue": "away",
@@ -4611,6 +5627,12 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-11-25T13:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-25T12:00:00+00:00"
         }
       ]
     },
@@ -5675,22 +6697,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-11-03T14:00:00+00:00"
-        }
-      ]
-    },
-    "Team 4jwq2gh1l8jm0ve": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 4,
-          "venue": "home",
-          "date": "2026-12-01T14:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-25T12:00:00+00:00"
         }
       ]
     },
@@ -8017,52 +9023,6 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-11-02T01:10:00+00:00"
-        }
-      ]
-    },
-    "Real Bengaluru": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-30T05:35:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-26T10:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-24T05:35:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-21T02:40:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-13T03:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-10T10:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-04T08:00:00+00:00"
         }
       ]
     },
@@ -22340,28 +23300,6 @@
         }
       ]
     },
-    "PSGC Ciamis": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-11-29T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 6,
-          "venue": "away",
-          "date": "2026-11-04T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-10-31T08:30:00+00:00"
-        }
-      ]
-    },
     "Chattrakan City": {
       "matches": [
         {
@@ -26406,32 +27344,6 @@
         }
       ]
     },
-    "Club Sure": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-28T01:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-14T01:10:00+00:00"
-        }
-      ]
-    },
-    "Caja Oblatos CFD II": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-28T01:00:00+00:00"
-        }
-      ]
-    },
     "Columbus Crew": {
       "matches": [
         {
@@ -28608,58 +29520,6 @@
         }
       ]
     },
-    "Kickstart Karnataka FC": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-28T06:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-21T02:40:00+00:00"
-        },
-        {
-          "gf": 4,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-19T08:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-16T08:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-12T05:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-09T03:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-07T03:00:00+00:00"
-        },
-        {
-          "gf": 5,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-05T03:00:00+00:00"
-        }
-      ]
-    },
     "Bengaluru Roots FC": {
       "matches": [
         {
@@ -28873,28 +29733,6 @@
           "ga": 1,
           "venue": "away",
           "date": "2026-11-12T13:00:00+00:00"
-        }
-      ]
-    },
-    "Addis Ketema FC W": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-28T07:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-23T08:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-18T07:00:00+00:00"
         }
       ]
     },
@@ -29289,40 +30127,6 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-10-30T08:30:00+00:00"
-        }
-      ]
-    },
-    "PSIM Yogyakarta": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-28T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-25T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-21T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-06T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-01T08:30:00+00:00"
         }
       ]
     },
@@ -30547,26 +31351,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-10-30T08:45:00+00:00"
-        }
-      ]
-    },
-    "Australia Women": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-28T08:45:00+00:00"
-        }
-      ]
-    },
-    "Colombia Women": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-28T08:45:00+00:00"
         }
       ]
     },
@@ -34058,28 +34842,6 @@
         }
       ]
     },
-    "Manila Digger FC": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-28T11:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-18T12:00:00+00:00"
-        },
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-04T12:30:00+00:00"
-        }
-      ]
-    },
     "Kisvárda FC U19": {
       "matches": [
         {
@@ -34133,6 +34895,56 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-10-30T12:00:00+00:00"
+        }
+      ]
+    },
+    "Vasas U19": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-28T11:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-21T09:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-07T09:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-10-30T12:00:00+00:00"
+        }
+      ]
+    },
+    "Illes Akademia Haladas U19": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-28T11:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 5,
+          "venue": "away",
+          "date": "2026-11-11T11:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-10-31T09:00:00+00:00"
         }
       ]
     },
@@ -34329,62 +35141,6 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-11-27T02:00:00+00:00"
-        }
-      ]
-    },
-    "Bangalore United FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-27T02:50:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-11-24T08:00:00+00:00"
-        }
-      ]
-    },
-    "Bangalore City": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-27T05:25:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-17T07:55:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-12T05:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-05T08:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-02T05:25:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-10-29T05:30:00+00:00"
         }
       ]
     },
@@ -35487,68 +36243,6 @@
           "ga": 3,
           "venue": "away",
           "date": "2026-11-02T15:30:00+00:00"
-        }
-      ]
-    },
-    "Hal FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-27T10:25:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-24T10:25:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-13T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-09T10:30:00+00:00"
-        }
-      ]
-    },
-    "ASC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-27T10:25:00+00:00"
-        },
-        {
-          "gf": 4,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-24T08:00:00+00:00"
-        },
-        {
-          "gf": 5,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-12T10:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-03T05:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-10-29T10:30:00+00:00"
         }
       ]
     },
@@ -40498,44 +41192,6 @@
         }
       ]
     },
-    "One Foundation U21": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-26T05:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-26T05:00:00+00:00"
-        }
-      ]
-    },
-    "Bidhannagar MSA U21": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-26T05:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-26T05:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-23T05:05:00+00:00"
-        }
-      ]
-    },
     "Ateneo Blue Eagles": {
       "matches": [
         {
@@ -41421,22 +42077,6 @@
           "ga": 1,
           "venue": "home",
           "date": "2026-11-23T06:30:00+00:00"
-        }
-      ]
-    },
-    "Indian Air Force": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-26T09:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-23T09:30:00+00:00"
         }
       ]
     },
@@ -49800,22 +50440,6 @@
         }
       ]
     },
-    "Garudayaksa FC": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-24T09:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-20T08:30:00+00:00"
-        }
-      ]
-    },
     "Kasetsart FC U21": {
       "matches": [
         {
@@ -53490,16 +54114,6 @@
         }
       ]
     },
-    "United SC U21": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-23T05:05:00+00:00"
-        }
-      ]
-    },
     "RS Sports Club": {
       "matches": [
         {
@@ -57064,22 +57678,6 @@
         }
       ]
     },
-    "Universitario De Vinto": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-23T21:15:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-10T00:30:00+00:00"
-        }
-      ]
-    },
     "Gualberto Villarroel Deportivo San José": {
       "matches": [
         {
@@ -58061,28 +58659,6 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-11-08T08:30:00+00:00"
-        }
-      ]
-    },
-    "Valenzuela PB–Mendiola": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-22T07:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-08T07:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-11-04T09:45:00+00:00"
         }
       ]
     },
@@ -61719,28 +62295,6 @@
           "ga": 1,
           "venue": "home",
           "date": "2026-10-29T10:00:00+00:00"
-        }
-      ]
-    },
-    "Vasas U19": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-21T09:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-07T09:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-10-30T12:00:00+00:00"
         }
       ]
     },
@@ -76216,22 +76770,6 @@
         }
       ]
     },
-    "Kedus Giorgis Women": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-16T07:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-12T07:00:00+00:00"
-        }
-      ]
-    },
     "Respublika FA B": {
       "matches": [
         {
@@ -81894,26 +82432,6 @@
         }
       ]
     },
-    "Koh Kong": {
-      "matches": [
-        {
-          "gf": 6,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-14T08:30:00+00:00"
-        }
-      ]
-    },
-    "Preah Sihanouk": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 6,
-          "venue": "away",
-          "date": "2026-11-14T08:30:00+00:00"
-        }
-      ]
-    },
     "Sang Maestro": {
       "matches": [
         {
@@ -87014,16 +87532,6 @@
         }
       ]
     },
-    "Real Potosi": {
-      "matches": [
-        {
-          "gf": 5,
-          "ga": 5,
-          "venue": "home",
-          "date": "2026-11-12T23:00:00+00:00"
-        }
-      ]
-    },
     "Nacional Potosi": {
       "matches": [
         {
@@ -87341,22 +87849,6 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-11-11T10:10:00+00:00"
-        }
-      ]
-    },
-    "Illes Akademia Haladas U19": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 5,
-          "venue": "away",
-          "date": "2026-11-11T11:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-10-31T09:00:00+00:00"
         }
       ]
     },
@@ -99532,22 +100024,6 @@
         }
       ]
     },
-    "Persikad Depok": {
-      "matches": [
-        {
-          "gf": 6,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-04T09:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-01T08:30:00+00:00"
-        }
-      ]
-    },
     "Falcon FC U20": {
       "matches": [
         {
@@ -106224,6 +106700,10 @@
       "goals_per_team": 1.643,
       "home_factor": 1.25
     },
+    "Bolivian Primera Division": {
+      "goals_per_team": 1.0,
+      "home_factor": 1.0
+    },
     "Categoría Primera A": {
       "goals_per_team": 0.795,
       "home_factor": 1.25
@@ -106233,15 +106713,51 @@
       "home_factor": 1.25
     },
     "Chinese Workers’ Football League": {
-      "goals_per_team": 1.5,
-      "home_factor": 0.85
+      "goals_per_team": 2.0,
+      "home_factor": 1.0
     },
     "Japanese University Championship": {
-      "goals_per_team": 1.667,
-      "home_factor": 1.105
+      "goals_per_team": 1.632,
+      "home_factor": 1.25
+    },
+    "Competition gy0or5jh": {
+      "goals_per_team": 0.0,
+      "home_factor": 1.08
     },
     "China.University League Guangdong": {
-      "goals_per_team": 1.714,
+      "goals_per_team": 1.9,
+      "home_factor": 1.25
+    },
+    "India U21 DL": {
+      "goals_per_team": 1.433,
+      "home_factor": 1.25
+    },
+    "Indian Bangalore Super Division": {
+      "goals_per_team": 1.598,
+      "home_factor": 1.031
+    },
+    "IND DSD": {
+      "goals_per_team": 1.0,
+      "home_factor": 1.25
+    },
+    "Philippines Football League": {
+      "goals_per_team": 2.625,
+      "home_factor": 0.853
+    },
+    "Ethiopia HL W": {
+      "goals_per_team": 1.18,
+      "home_factor": 0.85
+    },
+    "Cambodia Cup": {
+      "goals_per_team": 3.3,
+      "home_factor": 1.25
+    },
+    "IDN LC": {
+      "goals_per_team": 1.982,
+      "home_factor": 1.25
+    },
+    "International Friendly": {
+      "goals_per_team": 1.828,
       "home_factor": 1.25
     },
     "Aruba Division Di Honor": {
@@ -106264,18 +106780,6 @@
       "goals_per_team": 3.0,
       "home_factor": 0.85
     },
-    "Ethiopia HL W": {
-      "goals_per_team": 1.229,
-      "home_factor": 0.85
-    },
-    "International Friendly": {
-      "goals_per_team": 1.843,
-      "home_factor": 1.25
-    },
-    "Indian Bangalore Super Division": {
-      "goals_per_team": 1.621,
-      "home_factor": 1.066
-    },
     "Vietnam National First Class League": {
       "goals_per_team": 1.2,
       "home_factor": 0.85
@@ -106290,10 +106794,6 @@
     },
     "Italian Primavera Cup": {
       "goals_per_team": 3.625,
-      "home_factor": 1.25
-    },
-    "IND DSD": {
-      "goals_per_team": 1.0,
       "home_factor": 1.25
     },
     "AFC Champions League Elite": {
@@ -106347,10 +106847,6 @@
     "English U21 Professional Development League 2": {
       "goals_per_team": 2.156,
       "home_factor": 1.226
-    },
-    "IDN LC": {
-      "goals_per_team": 2.019,
-      "home_factor": 1.25
     },
     "Syrian Premier League": {
       "goals_per_team": 1.25,
@@ -106840,10 +107336,6 @@
       "goals_per_team": 1.475,
       "home_factor": 0.85
     },
-    "Philippines Football League": {
-      "goals_per_team": 2.727,
-      "home_factor": 0.85
-    },
     "Chinese Taiwan Mulan Football League": {
       "goals_per_team": 1.143,
       "home_factor": 1.25
@@ -106988,10 +107480,6 @@
       "goals_per_team": 2.312,
       "home_factor": 1.25
     },
-    "Bolivian Primera Division": {
-      "goals_per_team": 1.1,
-      "home_factor": 1.2
-    },
     "New Zealand Women's Premier Division": {
       "goals_per_team": 2.033,
       "home_factor": 1.103
@@ -107029,7 +107517,7 @@
       "home_factor": 1.25
     },
     "Hungary U19 A League": {
-      "goals_per_team": 1.794,
+      "goals_per_team": 1.75,
       "home_factor": 1.25
     },
     "Uzbekistan Pro League": {
@@ -107274,10 +107762,6 @@
     },
     "Guatemala Liga Nacional": {
       "goals_per_team": 1.188,
-      "home_factor": 1.25
-    },
-    "India U21 DL": {
-      "goals_per_team": 1.458,
       "home_factor": 1.25
     },
     "University Athletic Association of the Philippines": {
@@ -107879,10 +108363,6 @@
     "Thai University League": {
       "goals_per_team": 0.833,
       "home_factor": 1.25
-    },
-    "Cambodia Cup": {
-      "goals_per_team": 3.0,
-      "home_factor": 1.0
     },
     "IRQ U21": {
       "goals_per_team": 1.5,
