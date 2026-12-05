@@ -7,7 +7,7 @@
     "label": "06:00 EAT to 05:59 EAT next day"
   },
   "provider": "SportScore",
-  "fetchedAt": "2026-12-05T18:41:05.294919+03:00",
+  "fetchedAt": "2026-12-06T00:42:15.751548+03:00",
   "fixtureCount": 212,
   "fixtures": [
     {
@@ -548,9 +548,9 @@
       "awayLogo": "https://img.thesports.com/football/team/b2cbde39fd9624cdc34557182ba6ea18.png",
       "homeGoals": "1",
       "awayGoals": "0",
-      "league": "HKPLC",
+      "league": "Chinese Hong Kong League Cup",
       "country": "China",
-      "leagueLogo": "https://img.thesports.com/football/competition/7b213c1410bcb3e5420d231e9b348da2.png",
+      "leagueLogo": "https://img.thesports.com/football/competition/dc9bf025e3fde12e97e444a953b076a0.png",
       "round": null,
       "venue": null
     },

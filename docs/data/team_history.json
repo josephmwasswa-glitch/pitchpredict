@@ -2,9 +2,9 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-05T15:41:12.649349+00:00",
+  "generatedAt": "2026-12-05T21:42:26.808679+00:00",
   "completedMatches": 6842,
-  "teamCount": 6668,
+  "teamCount": 6667,
   "teams": {
     "Ferroviaria SP U20 (W)": {
       "matches": [
@@ -25906,26 +25906,6 @@
         }
       ]
     },
-    "Khomas Nampol FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-03T17:30:00+00:00"
-        }
-      ]
-    },
-    "UNAM FC": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-03T17:30:00+00:00"
-        }
-      ]
-    },
     "Hapoel Beer Sheva": {
       "matches": [
         {
@@ -26051,6 +26031,50 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-11-02T15:30:00+00:00"
+        }
+      ]
+    },
+    "Sporting Liesti": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-03T18:00:00+00:00"
+        }
+      ]
+    },
+    "Chindia Targoviste": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-03T18:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-30T15:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-11-23T15:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-15T10:00:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-05T15:00:00+00:00"
         }
       ]
     },
@@ -41415,34 +41439,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-11-04T08:00:00+00:00"
-        }
-      ]
-    },
-    "Chindia Targoviste": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-30T15:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-11-23T15:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-15T10:00:00+00:00"
-        },
-        {
-          "gf": 4,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-05T15:00:00+00:00"
         }
       ]
     },
@@ -108852,9 +108848,9 @@
       "goals_per_team": 1.5,
       "home_factor": 0.85
     },
-    "HKPLC": {
-      "goals_per_team": 0.5,
-      "home_factor": 1.08
+    "Chinese Hong Kong League Cup": {
+      "goals_per_team": 2.333,
+      "home_factor": 0.867
     },
     "Ganzhou City Football Super League": {
       "goals_per_team": 2.143,
@@ -109524,10 +109520,6 @@
       "goals_per_team": 1.143,
       "home_factor": 1.0
     },
-    "Namibia Premier League": {
-      "goals_per_team": 1.0,
-      "home_factor": 1.0
-    },
     "Israel Premier League": {
       "goals_per_team": 1.375,
       "home_factor": 1.25
@@ -109537,7 +109529,7 @@
       "home_factor": 0.85
     },
     "Romanian Cup": {
-      "goals_per_team": 2.375,
+      "goals_per_team": 2.5,
       "home_factor": 0.85
     },
     "CONCACAF Caribbean Cup": {
@@ -110859,10 +110851,6 @@
     "J.League Yamazaki Biscuit Levain Cup": {
       "goals_per_team": 1.812,
       "home_factor": 1.071
-    },
-    "Chinese Hong Kong League Cup": {
-      "goals_per_team": 2.7,
-      "home_factor": 0.85
     },
     "Laos Premier League": {
       "goals_per_team": 1.25,
