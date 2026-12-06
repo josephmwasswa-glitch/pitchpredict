@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-12-06T18:40:54.007291+03:00",
+  "generatedAt": "2026-12-07T00:42:32.019954+03:00",
   "predictionCount": 49,
   "fixtures": [
     {
@@ -1922,13 +1922,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Staf USM FC",
-      "away": "Kelantan City",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Butterworth Rangers",
       "away": "Star City U20",
       "status": "insufficient_history",
@@ -2243,13 +2236,6 @@
       "fixtureId": null,
       "home": "Colomiers U19",
       "away": "Nice U19",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Polissya Zhytomyr U21",
-      "away": "Epitsentr U21",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2611,6 +2597,13 @@
     },
     {
       "fixtureId": null,
+      "home": "Erzurum BB U19",
+      "away": "Kocaelispor U19",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
       "home": "Besiktas JK U19",
       "away": "Samsunspor U19",
       "status": "insufficient_history",
@@ -2648,13 +2641,6 @@
       "fixtureId": null,
       "home": "Nea Artaki",
       "away": "Diagoras Agias Paraskeuis",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Erzurum BB U19",
-      "away": "Kocaelispor U19",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2942,6 +2928,20 @@
       "fixtureId": null,
       "home": "Albacete B",
       "away": "RSD Alcala Henares",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Atletico Madrid C",
+      "away": "Real Valladol B",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "CD Atletico Paso",
+      "away": "Gimnástica Segoviana CF",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
