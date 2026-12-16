@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T15:19:09.440359+00:00",
+  "fetchedAt": "2026-12-16T09:27:27.046246+00:00",
   "timezone": "UTC",
   "sources": {
     "sports_mole": {
@@ -9,7 +9,7 @@
     },
     "soccer_vista": {
       "url": "https://www.soccervista.com/predictions/",
-      "status": "robots_disallow",
+      "status": "robots_unavailable",
       "forecastCount": 0
     },
     "forebet": {
