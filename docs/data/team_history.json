@@ -2,10 +2,660 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-18T00:17:48.816029+00:00",
-  "completedMatches": 6660,
-  "teamCount": 6368,
+  "generatedAt": "2026-12-18T09:16:14.974387+00:00",
+  "completedMatches": 6685,
+  "teamCount": 6389,
   "teams": {
+    "Shunde Polytechnic": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-18T00:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Railway Vocational and Technical College": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T00:30:00+00:00"
+        }
+      ]
+    },
+    "Santa Tecla Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-12T01:00:00+00:00"
+        }
+      ]
+    },
+    "Alianza FC San Salvador Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-14T00:00:00+00:00"
+        }
+      ]
+    },
+    "Sporting FC Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-09T02:00:00+00:00"
+        }
+      ]
+    },
+    "Alajuelense Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-12T02:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-09T02:00:00+00:00"
+        }
+      ]
+    },
+    "Turks and Caicos Islands Women": {
+      "matches": [
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-17T01:00:00+00:00"
+        }
+      ]
+    },
+    "British Virgin Islands (w)": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 6,
+          "venue": "away",
+          "date": "2026-12-18T01:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-17T01:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-15T02:00:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Donghua Vocational College": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-18T02:25:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Vocational and Technical College": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T02:25:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Lingnan Institute of Technology": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-18T02:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T02:30:00+00:00"
+        }
+      ]
+    },
+    "Shenzhen Institute of Information Technology": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-18T02:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-18T02:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Nanyang Polytechnic College": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-18T02:35:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-03T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Urban Construction Vocational College": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T02:35:00+00:00"
+        }
+      ]
+    },
+    "GMSC": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T04:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-11T04:30:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-17T07:25:00+00:00"
+        }
+      ]
+    },
+    "Mumbai Port Trust": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T04:30:00+00:00"
+        },
+        {
+          "gf": 5,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-04T04:30:00+00:00"
+        }
+      ]
+    },
+    "Guangdong College of Industry and Commerce": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-18T05:25:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Polytechnic College of Agriculture": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T05:25:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-03T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Polytechnic of Science and Trade": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T05:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Civil Aviation Vocational and Technical College": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Huaxia Vocational College": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-18T05:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Southern Vocational College": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Team dn1m1ghovo0moep": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Team 4wyrn4h7z7oq86p": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T05:30:00+00:00"
+        }
+      ]
+    },
+    "Guangzhou Huashang Vocational College": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T05:50:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T05:50:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-10T05:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-10T05:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 9,
+          "venue": "away",
+          "date": "2026-12-02T02:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 9,
+          "venue": "away",
+          "date": "2026-12-02T02:30:00+00:00"
+        }
+      ]
+    },
+    "Team k82rekh8z8nrepz": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T05:50:00+00:00"
+        }
+      ]
+    },
+    "Team l5ergph505wr8k0": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T05:50:00+00:00"
+        }
+      ]
+    },
+    "Shaanxi U18": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-16T07:00:00+00:00"
+        }
+      ]
+    },
+    "Guangdong U18": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-16T11:00:00+00:00"
+        }
+      ]
+    },
+    "Sichuan U18": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-16T07:00:00+00:00"
+        }
+      ]
+    },
+    "Shanghai U18": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-16T11:00:00+00:00"
+        }
+      ]
+    },
+    "Tianjin U18": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-16T07:00:00+00:00"
+        }
+      ]
+    },
+    "Jilin U18": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-16T11:00:00+00:00"
+        }
+      ]
+    },
+    "Anhui U18": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-16T07:00:00+00:00"
+        }
+      ]
+    },
+    "Hebei U18": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-16T11:00:00+00:00"
+        }
+      ]
+    },
+    "Addis Ababa Ketema Women": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-12T08:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-01T13:00:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-26T13:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-22T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-17T07:00:00+00:00"
+        }
+      ]
+    },
+    "Kedus Giorgis Women": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T07:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-08T12:50:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-16T07:00:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Vocational College of Science and Technology": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "home",
+          "date": "2026-12-18T07:30:00+00:00"
+        }
+      ]
+    },
+    "Team jw2r09hp4pkrz84": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T07:30:00+00:00"
+        }
+      ]
+    },
+    "Guangdong Innovative Technical College": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-18T07:35:00+00:00"
+        }
+      ]
+    },
+    "Team dj2ryohdvdpq1zp": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-18T07:35:00+00:00"
+        }
+      ]
+    },
     "Atletico Bucaramanga": {
       "matches": [
         {
@@ -65,32 +715,6 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-11-14T01:30:00+00:00"
-        }
-      ]
-    },
-    "Turks and Caicos Islands Women": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-12-17T01:00:00+00:00"
-        }
-      ]
-    },
-    "British Virgin Islands (w)": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-17T01:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-15T02:00:00+00:00"
         }
       ]
     },
@@ -336,7 +960,7 @@
         }
       ]
     },
-    "Team y0or5jh0x17qwzv": {
+    "Guangzhou Huanan Business College": {
       "matches": [
         {
           "gf": 4,
@@ -348,6 +972,12 @@
     },
     "Guangdong Technical Normal University": {
       "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-17T05:25:00+00:00"
+        },
         {
           "gf": 0,
           "ga": 0,
@@ -424,16 +1054,6 @@
           "gf": 1,
           "ga": 1,
           "venue": "away",
-          "date": "2026-12-17T05:25:00+00:00"
-        }
-      ]
-    },
-    "Team x7lm7ph5gplm2wd": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
           "date": "2026-12-17T05:25:00+00:00"
         }
       ]
@@ -1042,7 +1662,7 @@
         }
       ]
     },
-    "Team 2y8m4zh401eql07": {
+    "HVBD Nutifood U19": {
       "matches": [
         {
           "gf": 0,
@@ -4622,7 +5242,7 @@
         }
       ]
     },
-    "Team dj2ryohdv2pq1zp": {
+    "Play It Forward FC": {
       "matches": [
         {
           "gf": 1,
@@ -8128,6 +8748,70 @@
         }
       ]
     },
+    "Ceara Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-17T23:00:00+00:00"
+        }
+      ]
+    },
+    "ABC (W)": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-17T23:00:00+00:00"
+        }
+      ]
+    },
+    "CD Olimpia Reserves": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-07T21:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-23T19:00:00+00:00"
+        }
+      ]
+    },
+    "CD Platense Reserves": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-14T21:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-16T21:00:00+00:00"
+        }
+      ]
+    },
     "America de Cali": {
       "matches": [
         {
@@ -8318,32 +9002,12 @@
         }
       ]
     },
-    "Shaanxi U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-16T07:00:00+00:00"
-        }
-      ]
-    },
     "Shandong U18": {
       "matches": [
         {
           "gf": 1,
           "ga": 0,
           "venue": "home",
-          "date": "2026-12-16T07:00:00+00:00"
-        }
-      ]
-    },
-    "Sichuan U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
           "date": "2026-12-16T07:00:00+00:00"
         }
       ]
@@ -8358,32 +9022,12 @@
         }
       ]
     },
-    "Tianjin U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-16T07:00:00+00:00"
-        }
-      ]
-    },
     "Jiangsu U18": {
       "matches": [
         {
           "gf": 4,
           "ga": 0,
           "venue": "home",
-          "date": "2026-12-16T07:00:00+00:00"
-        }
-      ]
-    },
-    "Anhui U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 4,
-          "venue": "away",
           "date": "2026-12-16T07:00:00+00:00"
         }
       ]
@@ -10010,32 +10654,12 @@
         }
       ]
     },
-    "Guangdong U18": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-16T11:00:00+00:00"
-        }
-      ]
-    },
     "Henan U18": {
       "matches": [
         {
           "gf": 1,
           "ga": 1,
           "venue": "away",
-          "date": "2026-12-16T11:00:00+00:00"
-        }
-      ]
-    },
-    "Shanghai U18": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "home",
           "date": "2026-12-16T11:00:00+00:00"
         }
       ]
@@ -10050,32 +10674,12 @@
         }
       ]
     },
-    "Jilin U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-16T11:00:00+00:00"
-        }
-      ]
-    },
     "Liaoning U18": {
       "matches": [
         {
           "gf": 0,
           "ga": 0,
           "venue": "away",
-          "date": "2026-12-16T11:00:00+00:00"
-        }
-      ]
-    },
-    "Hebei U18": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "home",
           "date": "2026-12-16T11:00:00+00:00"
         }
       ]
@@ -22522,16 +23126,6 @@
         }
       ]
     },
-    "Alianza FC San Salvador Women": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-14T00:00:00+00:00"
-        }
-      ]
-    },
     "CD FAS Women": {
       "matches": [
         {
@@ -29209,22 +29803,6 @@
           "ga": 4,
           "venue": "away",
           "date": "2026-12-14T20:10:00+00:00"
-        }
-      ]
-    },
-    "CD Platense Reserves": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-14T21:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-16T21:00:00+00:00"
         }
       ]
     },
@@ -38724,16 +39302,6 @@
         }
       ]
     },
-    "Santa Tecla Women": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-12T01:00:00+00:00"
-        }
-      ]
-    },
     "Fuerte San Francisco Women": {
       "matches": [
         {
@@ -38741,22 +39309,6 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-12-12T01:00:00+00:00"
-        }
-      ]
-    },
-    "Alajuelense Women": {
-      "matches": [
-        {
-          "gf": 4,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-12-12T02:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-09T02:00:00+00:00"
         }
       ]
     },
@@ -41311,46 +41863,6 @@
           "ga": 1,
           "venue": "home",
           "date": "2026-11-21T03:00:00+00:00"
-        }
-      ]
-    },
-    "Addis Ababa Ketema Women": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-12T08:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-12-08T07:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-01T13:00:00+00:00"
-        },
-        {
-          "gf": 4,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-26T13:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-22T07:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-17T07:00:00+00:00"
         }
       ]
     },
@@ -46169,22 +46681,6 @@
           "ga": 7,
           "venue": "away",
           "date": "2026-12-02T06:30:00+00:00"
-        }
-      ]
-    },
-    "GMSC": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-11T04:30:00+00:00"
-        },
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-17T07:25:00+00:00"
         }
       ]
     },
@@ -51854,34 +52350,6 @@
         }
       ]
     },
-    "Guangzhou Huashang Vocational College": {
-      "matches": [
-        {
-          "gf": 4,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-10T05:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-10T05:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 9,
-          "venue": "away",
-          "date": "2026-12-02T02:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 9,
-          "venue": "away",
-          "date": "2026-12-02T02:30:00+00:00"
-        }
-      ]
-    },
     "Shaoguan College": {
       "matches": [
         {
@@ -54815,16 +55283,6 @@
           "ga": 5,
           "venue": "away",
           "date": "2026-12-09T01:30:00+00:00"
-        }
-      ]
-    },
-    "Sporting FC Women": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-12-09T02:00:00+00:00"
         }
       ]
     },
@@ -57792,22 +58250,6 @@
         }
       ]
     },
-    "Mumbai Port Trust": {
-      "matches": [
-        {
-          "gf": 5,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-08T07:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-04T04:30:00+00:00"
-        }
-      ]
-    },
     "Thanh Duoc": {
       "matches": [
         {
@@ -59035,28 +59477,6 @@
           "ga": 2,
           "venue": "away",
           "date": "2026-11-27T12:15:00+00:00"
-        }
-      ]
-    },
-    "Kedus Giorgis Women": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-12-08T12:50:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-02T07:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-16T07:00:00+00:00"
         }
       ]
     },
@@ -63463,22 +63883,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-12-07T21:00:00+00:00"
-        }
-      ]
-    },
-    "CD Olimpia Reserves": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-12-07T21:00:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-23T19:00:00+00:00"
         }
       ]
     },
@@ -73270,32 +73674,12 @@
         }
       ]
     },
-    "Guangzhou Nanyang Polytechnic College": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-03T05:30:00+00:00"
-        }
-      ]
-    },
     "Guangzhou University II": {
       "matches": [
         {
           "gf": 2,
           "ga": 1,
           "venue": "home",
-          "date": "2026-12-03T05:30:00+00:00"
-        }
-      ]
-    },
-    "Guangdong Polytechnic College of Agriculture": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
           "date": "2026-12-03T05:30:00+00:00"
         }
       ]
@@ -105400,13 +105784,37 @@
     }
   },
   "league_averages": {
+    "China.University League Guangdong": {
+      "goals_per_team": 1.369,
+      "home_factor": 1.25
+    },
+    "El Salvador Women's Primera Division": {
+      "goals_per_team": 0.667,
+      "home_factor": 1.25
+    },
+    "CostaRica Women's Primera Division": {
+      "goals_per_team": 1.625,
+      "home_factor": 1.167
+    },
+    "International Friendly": {
+      "goals_per_team": 1.855,
+      "home_factor": 1.236
+    },
+    "Mumbai Premier League": {
+      "goals_per_team": 2.053,
+      "home_factor": 0.902
+    },
+    "National Youth Men's Football Games": {
+      "goals_per_team": 1.125,
+      "home_factor": 1.25
+    },
+    "Ethiopia HL W": {
+      "goals_per_team": 1.2,
+      "home_factor": 0.953
+    },
     "Categoría Primera A": {
       "goals_per_team": 1.294,
       "home_factor": 0.913
-    },
-    "International Friendly": {
-      "goals_per_team": 1.847,
-      "home_factor": 1.21
     },
     "India U21 DL": {
       "goals_per_team": 1.353,
@@ -105419,10 +105827,6 @@
     "Honduras Primera Division": {
       "goals_per_team": 1.867,
       "home_factor": 1.24
-    },
-    "China.University League Guangdong": {
-      "goals_per_team": 1.436,
-      "home_factor": 1.25
     },
     "Ethiopian Higher League": {
       "goals_per_team": 1.341,
@@ -105487,10 +105891,6 @@
     "Iraq FA Cup": {
       "goals_per_team": 2.444,
       "home_factor": 1.25
-    },
-    "Ethiopia HL W": {
-      "goals_per_team": 1.191,
-      "home_factor": 0.884
     },
     "IRQ U21": {
       "goals_per_team": 1.158,
@@ -105688,17 +106088,17 @@
       "goals_per_team": 1.438,
       "home_factor": 1.25
     },
+    "Copa Maria Bonita": {
+      "goals_per_team": 1.0,
+      "home_factor": 1.0
+    },
+    "HOR L": {
+      "goals_per_team": 1.812,
+      "home_factor": 1.25
+    },
     "Colombian Copa BetPlay DIMAYOR": {
       "goals_per_team": 0.75,
       "home_factor": 1.25
-    },
-    "National Youth Men's Football Games": {
-      "goals_per_team": 0.938,
-      "home_factor": 1.25
-    },
-    "Mumbai Premier League": {
-      "goals_per_team": 2.083,
-      "home_factor": 0.85
     },
     "Indonesia Liga Nusantara": {
       "goals_per_team": 1.304,
@@ -106080,10 +106480,6 @@
       "goals_per_team": 1.714,
       "home_factor": 0.85
     },
-    "El Salvador Women's Primera Division": {
-      "goals_per_team": 0.75,
-      "home_factor": 1.25
-    },
     "National Premier Soccer League": {
       "goals_per_team": 2.182,
       "home_factor": 1.25
@@ -106280,10 +106676,6 @@
       "goals_per_team": 2.75,
       "home_factor": 1.25
     },
-    "HOR L": {
-      "goals_per_team": 1.929,
-      "home_factor": 1.25
-    },
     "CHI Liga de Primera": {
       "goals_per_team": 2.0,
       "home_factor": 0.85
@@ -106467,10 +106859,6 @@
     "Bolivian Primera Division": {
       "goals_per_team": 1.5,
       "home_factor": 0.875
-    },
-    "CostaRica Women's Primera Division": {
-      "goals_per_team": 2.0,
-      "home_factor": 1.0
     },
     "Chinese Taiwan Football League Division 2": {
       "goals_per_team": 1.605,
