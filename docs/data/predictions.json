@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-12-19T17:56:18.765086+03:00",
+  "generatedAt": "2026-12-19T22:01:48.512058+03:00",
   "predictionCount": 39,
   "fixtures": [
     {
@@ -972,36 +972,36 @@
         "awayTeamMatches": 7
       },
       "expectedGoals": {
-        "home": 1.38,
-        "away": 1.9
+        "home": 1.35,
+        "away": 1.85
       },
       "probabilities": {
-        "1": 28.0,
-        "X": 22.3,
-        "2": 49.7,
-        "1X": 50.3,
-        "X2": 72.0,
-        "12": 77.7,
-        "BTTS Yes": 63.8,
-        "BTTS No": 36.2,
-        "Over 1.5": 84.0,
-        "Under 1.5": 16.0,
-        "Over 2.5": 63.8,
-        "Under 2.5": 36.2,
-        "1 + Over 2.5": 19.3,
-        "2 + Over 2.5": 35.8,
-        "1X + Over 2.5": 28.0,
-        "X2 + Over 2.5": 44.5,
-        "1X + Over 1.5": 41.4,
-        "X2 + Over 1.5": 61.1,
-        "BTTS + Over 2.5": 53.9,
-        "Home win + BTTS": 16.8,
-        "Away win + BTTS": 28.4,
-        "1X + BTTS": 35.4,
-        "X2 + BTTS": 46.9
+        "1": 28.1,
+        "X": 22.6,
+        "2": 49.2,
+        "1X": 50.8,
+        "X2": 71.9,
+        "12": 77.4,
+        "BTTS Yes": 62.6,
+        "BTTS No": 37.4,
+        "Over 1.5": 83.0,
+        "Under 1.5": 17.0,
+        "Over 2.5": 62.2,
+        "Under 2.5": 37.8,
+        "1 + Over 2.5": 18.9,
+        "2 + Over 2.5": 34.8,
+        "1X + Over 2.5": 27.4,
+        "X2 + Over 2.5": 43.3,
+        "1X + Over 1.5": 41.2,
+        "X2 + Over 1.5": 60.4,
+        "BTTS + Over 2.5": 52.4,
+        "Home win + BTTS": 16.5,
+        "Away win + BTTS": 27.5,
+        "1X + BTTS": 35.1,
+        "X2 + BTTS": 46.1
       },
       "topProbabilityMarket": "Over 1.5",
-      "topProbability": 84.0,
+      "topProbability": 83.0,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -1663,37 +1663,44 @@
         "awayTeamMatches": 5
       },
       "expectedGoals": {
-        "home": 3.66,
-        "away": 0.65
+        "home": 3.65,
+        "away": 0.64
       },
       "probabilities": {
-        "1": 89.7,
+        "1": 89.8,
         "X": 7.1,
-        "2": 3.2,
-        "1X": 96.8,
-        "X2": 10.3,
+        "2": 3.1,
+        "1X": 96.9,
+        "X2": 10.2,
         "12": 92.9,
-        "BTTS Yes": 46.8,
-        "BTTS No": 53.2,
-        "Over 1.5": 92.8,
-        "Under 1.5": 7.2,
-        "Over 2.5": 80.2,
-        "Under 2.5": 19.8,
-        "1 + Over 2.5": 75.7,
-        "2 + Over 2.5": 2.0,
-        "1X + Over 2.5": 78.2,
-        "X2 + Over 2.5": 4.6,
-        "1X + Over 1.5": 90.5,
-        "X2 + Over 1.5": 8.1,
-        "BTTS + Over 2.5": 43.5,
-        "Home win + BTTS": 39.0,
+        "BTTS Yes": 45.9,
+        "BTTS No": 54.1,
+        "Over 1.5": 92.6,
+        "Under 1.5": 7.4,
+        "Over 2.5": 79.8,
+        "Under 2.5": 20.2,
+        "1 + Over 2.5": 75.4,
+        "2 + Over 2.5": 1.9,
+        "1X + Over 2.5": 77.9,
+        "X2 + Over 2.5": 4.4,
+        "1X + Over 1.5": 90.4,
+        "X2 + Over 1.5": 7.9,
+        "BTTS + Over 2.5": 42.6,
+        "Home win + BTTS": 38.3,
         "Away win + BTTS": 1.9,
-        "1X + BTTS": 44.8,
-        "X2 + BTTS": 7.7
+        "1X + BTTS": 44.0,
+        "X2 + BTTS": 7.5
       },
       "topProbabilityMarket": "1X",
-      "topProbability": 96.8,
+      "topProbability": 96.9,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
+    },
+    {
+      "fixtureId": null,
+      "home": "Genclerbirligi U19",
+      "away": "Corum Belediyespor U19",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
     },
     {
       "fixtureId": null,
@@ -1706,20 +1713,6 @@
       "fixtureId": null,
       "home": "Strasbourg U19",
       "away": "Annecy U19",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Luyando Foundation FC (W)",
-      "away": "National Assembly FC (w)",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Genclerbirligi U19",
-      "away": "Corum Belediyespor U19",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -1978,15 +1971,15 @@
     },
     {
       "fixtureId": null,
-      "home": "Nakhon Si United FC",
-      "away": "Phetchaburi PBRU FC",
+      "home": "Muang Trang United",
+      "away": "North Bangkok University",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
     {
       "fixtureId": null,
-      "home": "Muang Trang United",
-      "away": "North Bangkok University",
+      "home": "Nakhon Si United FC",
+      "away": "Phetchaburi PBRU FC",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -2127,36 +2120,36 @@
         "awayTeamMatches": 6
       },
       "expectedGoals": {
-        "home": 1.09,
+        "home": 1.08,
         "away": 0.49
       },
       "probabilities": {
-        "1": 50.4,
-        "X": 33.1,
-        "2": 16.6,
-        "1X": 83.4,
-        "X2": 49.6,
-        "12": 66.9,
-        "BTTS Yes": 25.9,
-        "BTTS No": 74.1,
-        "Over 1.5": 47.1,
-        "Under 1.5": 52.9,
-        "Over 2.5": 21.3,
-        "Under 2.5": 78.7,
-        "1 + Over 2.5": 15.7,
+        "1": 50.0,
+        "X": 33.3,
+        "2": 16.7,
+        "1X": 83.3,
+        "X2": 50.0,
+        "12": 66.7,
+        "BTTS Yes": 25.6,
+        "BTTS No": 74.4,
+        "Over 1.5": 46.6,
+        "Under 1.5": 53.4,
+        "Over 2.5": 20.9,
+        "Under 2.5": 79.1,
+        "1 + Over 2.5": 15.4,
         "2 + Over 2.5": 4.0,
-        "1X + Over 2.5": 17.3,
-        "X2 + Over 2.5": 5.6,
-        "1X + Over 1.5": 40.6,
+        "1X + Over 2.5": 17.0,
+        "X2 + Over 2.5": 5.5,
+        "1X + Over 1.5": 40.1,
         "X2 + Over 1.5": 19.1,
-        "BTTS + Over 2.5": 14.8,
-        "Home win + BTTS": 9.7,
+        "BTTS + Over 2.5": 14.6,
+        "Home win + BTTS": 9.6,
         "Away win + BTTS": 3.5,
-        "1X + BTTS": 22.4,
+        "1X + BTTS": 22.1,
         "X2 + BTTS": 16.1
       },
       "topProbabilityMarket": "1X",
-      "topProbability": 83.4,
+      "topProbability": 83.3,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -2577,13 +2570,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Naivas FC",
-      "away": "Spitfire",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Al Hilal Youth",
       "away": "Al-Qadasiya Youth",
       "status": "insufficient_history",
@@ -2600,6 +2586,20 @@
       "fixtureId": null,
       "home": "Kuala Lumpur City FC",
       "away": "Terengganu FC",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Ittihad Haret Naameh",
+      "away": "Team vjxm8gh2v2zr6od",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Al-Qotah",
+      "away": "Baish",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
