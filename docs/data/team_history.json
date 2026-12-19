@@ -2,7 +2,7 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-19T19:01:56.277968+00:00",
+  "generatedAt": "2026-12-19T23:45:37.094268+00:00",
   "completedMatches": 6866,
   "teamCount": 6397,
   "teams": {
@@ -9016,7 +9016,7 @@
       "matches": [
         {
           "gf": 1,
-          "ga": 1,
+          "ga": 2,
           "venue": "home",
           "date": "2026-12-19T12:10:00+00:00"
         },
@@ -9043,7 +9043,7 @@
     "Al-Qadasiya Youth": {
       "matches": [
         {
-          "gf": 1,
+          "gf": 2,
           "ga": 1,
           "venue": "away",
           "date": "2026-12-19T12:10:00+00:00"
@@ -108277,8 +108277,8 @@
       "home_factor": 1.25
     },
     "Saudi Arabia Youth League": {
-      "goals_per_team": 1.625,
-      "home_factor": 0.978
+      "goals_per_team": 1.643,
+      "home_factor": 0.957
     },
     "Lebanese Premier 2": {
       "goals_per_team": 1.5,

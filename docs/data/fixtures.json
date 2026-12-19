@@ -7,7 +7,7 @@
     "label": "06:00 EAT to 05:59 EAT next day"
   },
   "provider": "SportScore",
-  "fetchedAt": "2026-12-19T22:01:48.512058+03:00",
+  "fetchedAt": "2026-12-20T02:45:30.596734+03:00",
   "fixtureCount": 195,
   "fixtures": [
     {
@@ -3097,7 +3097,7 @@
       "homeLogo": "https://img.thesports.com/football/team/e667e6c54103372cee15ddc8ade775b7.png",
       "awayLogo": "https://img.thesports.com/football/team/e17f5042860020b3da18ac4556280103.png",
       "homeGoals": "1",
-      "awayGoals": "1",
+      "awayGoals": "2",
       "league": "Saudi Arabia Youth League",
       "country": "Saudi Arabia",
       "leagueLogo": "https://img.thesports.com/football/competition/b056eb1587586b71e2da9acfe4fbd19e.jpg",
