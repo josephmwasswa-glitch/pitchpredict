@@ -7,7 +7,7 @@
     "label": "06:00 EAT to 05:59 EAT next day"
   },
   "provider": "SportScore",
-  "fetchedAt": "2026-12-26T22:18:30.206801+03:00",
+  "fetchedAt": "2026-12-27T03:24:56.032377+03:00",
   "fixtureCount": 203,
   "fixtures": [
     {
@@ -3335,7 +3335,7 @@
       "homeLogo": "https://img.thesports.com/football/team/e3a8f228e9db51e365899ad50d482fa0.png",
       "awayLogo": "https://img.thesports.com/football/team/8e66d2ec1235b81034cb29d71cfc171f.png",
       "homeGoals": "4",
-      "awayGoals": "2",
+      "awayGoals": "3",
       "league": "English Southern League Central Division",
       "country": "England",
       "leagueLogo": "https://img.thesports.com/football/competition/f6ba2d1671ef84a7d1a2cc11291c7017.png",
