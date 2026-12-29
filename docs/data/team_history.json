@@ -2,10 +2,474 @@
   "source": "SportScore",
   "sourceUrl": "https://sportscore.com/developers/api/",
   "windowDays": 35,
-  "generatedAt": "2026-12-29T00:06:55.861140+00:00",
-  "completedMatches": 6437,
-  "teamCount": 5861,
+  "generatedAt": "2026-12-29T10:34:06.717014+00:00",
+  "completedMatches": 6455,
+  "teamCount": 5881,
   "teams": {
+    "Arnett Gardens": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-29T01:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-24T20:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-22T01:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-01T01:00:00+00:00"
+        }
+      ]
+    },
+    "Cavalier FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-29T01:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-08T01:00:00+00:00"
+        }
+      ]
+    },
+    "Northern United FC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-29T06:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-22T06:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-07T09:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-02T09:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-11-30T06:30:00+00:00"
+        }
+      ]
+    },
+    "Friends United": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-29T06:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-09T09:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-04T06:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-11-30T09:30:00+00:00"
+        }
+      ]
+    },
+    "Mumbai Port Trust": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-29T07:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-22T06:55:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-18T04:30:00+00:00"
+        },
+        {
+          "gf": 5,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-08T07:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-04T04:30:00+00:00"
+        }
+      ]
+    },
+    "Mumbai Soccer Prodigies": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-29T07:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-04T07:15:00+00:00"
+        }
+      ]
+    },
+    "MCB Oued Sly U20": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-29T08:00:00+00:00"
+        }
+      ]
+    },
+    "ORB Oued Fodda U20": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-29T08:00:00+00:00"
+        }
+      ]
+    },
+    "Bashundhara Kings": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-25T08:30:00+00:00"
+        },
+        {
+          "gf": 8,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-18T08:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-12T11:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-01T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-11-27T11:30:00+00:00"
+        }
+      ]
+    },
+    "PWD Sports Club": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-25T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-18T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-15T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-01T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-11-28T08:30:00+00:00"
+        }
+      ]
+    },
+    "MSPCC City Club": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-26T08:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-19T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-15T12:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-28T08:30:00+00:00"
+        }
+      ]
+    },
+    "Dhaka Wanderers": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 6,
+          "venue": "home",
+          "date": "2026-12-25T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-19T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 6,
+          "venue": "home",
+          "date": "2026-12-15T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "home",
+          "date": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-01T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-27T08:30:00+00:00"
+        }
+      ]
+    },
+    "Bangladesh Police Club": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-25T08:30:00+00:00"
+        },
+        {
+          "gf": 6,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-15T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-11T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-04T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 4,
+          "venue": "home",
+          "date": "2026-12-01T08:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "home",
+          "date": "2026-11-27T08:30:00+00:00"
+        }
+      ]
+    },
+    "Arambagh KS": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 3,
+          "venue": "away",
+          "date": "2026-12-29T08:30:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-18T08:30:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-15T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 6,
+          "venue": "home",
+          "date": "2026-12-12T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-01T08:30:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-11-27T08:30:00+00:00"
+        }
+      ]
+    },
     "National Defense Forces": {
       "matches": [
         {
@@ -2726,6 +3190,164 @@
         }
       ]
     },
+    "Bowers Pitsea": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Hashtag United": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        },
+        {
+          "gf": 4,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-15T19:45:00+00:00"
+        }
+      ]
+    },
+    "Kinondoni MC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Nyumbu FC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Rayon Sports Women": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Police WFC (W)": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Singida Black Stars": {
+      "matches": [
+        {
+          "gf": 13,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 3,
+          "venue": "home",
+          "date": "2026-12-25T13:00:00+00:00"
+        },
+        {
+          "gf": 0,
+          "ga": 7,
+          "venue": "home",
+          "date": "2026-12-11T13:15:00+00:00"
+        }
+      ]
+    },
+    "Lindi Soccer AC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 13,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "IAA SC": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Aca Eagle": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Sittingbourne": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 5,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Sepei Unite": {
+      "matches": [
+        {
+          "gf": 5,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Faversham Town": {
+      "matches": [
+        {
+          "gf": 4,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    "Ashford Utd": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 4,
+          "venue": "away",
+          "date": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
     "Dabarosa SC New Halfa": {
       "matches": [
         {
@@ -4460,6 +5082,26 @@
         }
       ]
     },
+    "Warri Wolves FC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "Barau FC": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
     "Nasarawa United": {
       "matches": [
         {
@@ -4523,6 +5165,38 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "Kano Pillars": {
+      "matches": [
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "Rivers United": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-28T15:00:00+00:00"
+        },
+        {
+          "gf": 3,
+          "ga": 2,
+          "venue": "away",
+          "date": "2026-12-14T15:00:00+00:00"
+        },
+        {
+          "gf": 2,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-08T15:00:00+00:00"
         }
       ]
     },
@@ -4649,6 +5323,52 @@
         {
           "gf": 5,
           "ga": 2,
+          "venue": "away",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "Waltham Abbey": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "home",
+          "date": "2026-12-28T15:00:00+00:00"
+        },
+        {
+          "gf": 1,
+          "ga": 0,
+          "venue": "away",
+          "date": "2026-12-15T19:45:00+00:00"
+        }
+      ]
+    },
+    "Winslow United": {
+      "matches": [
+        {
+          "gf": 0,
+          "ga": 1,
+          "venue": "away",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "Hadley": {
+      "matches": [
+        {
+          "gf": 3,
+          "ga": 1,
+          "venue": "home",
+          "date": "2026-12-28T15:00:00+00:00"
+        }
+      ]
+    },
+    "London Lions": {
+      "matches": [
+        {
+          "gf": 1,
+          "ga": 3,
           "venue": "away",
           "date": "2026-12-28T15:00:00+00:00"
         }
@@ -15028,46 +15748,6 @@
         }
       ]
     },
-    "MSPCC City Club": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-26T08:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-19T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-15T12:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-28T08:30:00+00:00"
-        }
-      ]
-    },
     "Abahani Limited Dhaka": {
       "matches": [
         {
@@ -22454,86 +23134,6 @@
         }
       ]
     },
-    "PWD Sports Club": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-25T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-18T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-12-15T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-12-01T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-11-28T08:30:00+00:00"
-        }
-      ]
-    },
-    "Bashundhara Kings": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-25T08:30:00+00:00"
-        },
-        {
-          "gf": 8,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-18T08:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-12T11:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-01T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-11-27T11:30:00+00:00"
-        }
-      ]
-    },
     "Mohammedan Dhaka": {
       "matches": [
         {
@@ -22617,92 +23217,6 @@
           "ga": 3,
           "venue": "home",
           "date": "2026-11-28T08:30:00+00:00"
-        }
-      ]
-    },
-    "Dhaka Wanderers": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 6,
-          "venue": "home",
-          "date": "2026-12-25T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-19T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 6,
-          "venue": "home",
-          "date": "2026-12-15T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 4,
-          "venue": "home",
-          "date": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 4,
-          "venue": "away",
-          "date": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-01T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-27T08:30:00+00:00"
-        }
-      ]
-    },
-    "Bangladesh Police Club": {
-      "matches": [
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-25T08:30:00+00:00"
-        },
-        {
-          "gf": 6,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-15T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-11T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-04T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 4,
-          "venue": "home",
-          "date": "2026-12-01T08:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-11-27T08:30:00+00:00"
         }
       ]
     },
@@ -26499,22 +27013,6 @@
           "ga": 0,
           "venue": "away",
           "date": "2026-12-17T12:45:00+00:00"
-        }
-      ]
-    },
-    "Singida Black Stars": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "home",
-          "date": "2026-12-25T13:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 7,
-          "venue": "home",
-          "date": "2026-12-11T13:15:00+00:00"
         }
       ]
     },
@@ -32224,28 +32722,6 @@
         }
       ]
     },
-    "Arnett Gardens": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-24T20:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-22T01:00:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-01T01:00:00+00:00"
-        }
-      ]
-    },
     "Kyushu Sangyo University SC": {
       "matches": [
         {
@@ -32759,34 +33235,6 @@
           "ga": 1,
           "venue": "home",
           "date": "2026-12-07T09:30:00+00:00"
-        }
-      ]
-    },
-    "Friends United": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-23T06:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-09T09:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-12-04T06:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 0,
-          "venue": "home",
-          "date": "2026-11-30T09:30:00+00:00"
         }
       ]
     },
@@ -37939,62 +38387,6 @@
           "ga": 1,
           "venue": "home",
           "date": "2026-12-22T05:30:00+00:00"
-        }
-      ]
-    },
-    "Northern United FC": {
-      "matches": [
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-07T09:30:00+00:00"
-        },
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-02T09:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-11-30T06:30:00+00:00"
-        }
-      ]
-    },
-    "Mumbai Port Trust": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 2,
-          "venue": "home",
-          "date": "2026-12-22T06:55:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 3,
-          "venue": "away",
-          "date": "2026-12-18T04:30:00+00:00"
-        },
-        {
-          "gf": 5,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-08T07:00:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-04T04:30:00+00:00"
         }
       ]
     },
@@ -56216,46 +56608,6 @@
         }
       ]
     },
-    "Arambagh KS": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-18T08:30:00+00:00"
-        },
-        {
-          "gf": 3,
-          "ga": 1,
-          "venue": "away",
-          "date": "2026-12-15T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 6,
-          "venue": "home",
-          "date": "2026-12-12T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-05T08:30:00+00:00"
-        },
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-01T08:30:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-11-27T08:30:00+00:00"
-        }
-      ]
-    },
     "Perth Glory": {
       "matches": [
         {
@@ -66142,16 +66494,6 @@
         }
       ]
     },
-    "Waltham Abbey": {
-      "matches": [
-        {
-          "gf": 1,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-15T19:45:00+00:00"
-        }
-      ]
-    },
     "Rushden Diamonds": {
       "matches": [
         {
@@ -66228,16 +66570,6 @@
           "gf": 2,
           "ga": 3,
           "venue": "away",
-          "date": "2026-12-15T19:45:00+00:00"
-        }
-      ]
-    },
-    "Hashtag United": {
-      "matches": [
-        {
-          "gf": 4,
-          "ga": 0,
-          "venue": "home",
           "date": "2026-12-15T19:45:00+00:00"
         }
       ]
@@ -67657,22 +67989,6 @@
           "ga": 2,
           "venue": "home",
           "date": "2026-12-14T15:00:00+00:00"
-        }
-      ]
-    },
-    "Rivers United": {
-      "matches": [
-        {
-          "gf": 3,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-14T15:00:00+00:00"
-        },
-        {
-          "gf": 2,
-          "ga": 1,
-          "venue": "home",
-          "date": "2026-12-08T15:00:00+00:00"
         }
       ]
     },
@@ -80630,16 +80946,6 @@
         }
       ]
     },
-    "Cavalier FC": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 0,
-          "venue": "away",
-          "date": "2026-12-08T01:00:00+00:00"
-        }
-      ]
-    },
     "Jain Irrigation": {
       "matches": [
         {
@@ -88233,16 +88539,6 @@
           "ga": 8,
           "venue": "home",
           "date": "2026-12-01T07:00:00+00:00"
-        }
-      ]
-    },
-    "Mumbai Soccer Prodigies": {
-      "matches": [
-        {
-          "gf": 0,
-          "ga": 2,
-          "venue": "away",
-          "date": "2026-12-04T07:15:00+00:00"
         }
       ]
     },
@@ -100696,13 +100992,29 @@
     }
   },
   "league_averages": {
+    "Jamaica Premier League": {
+      "goals_per_team": 1.735,
+      "home_factor": 1.25
+    },
+    "IND DSD": {
+      "goals_per_team": 1.196,
+      "home_factor": 1.161
+    },
+    "Indian Mumbai elite League": {
+      "goals_per_team": 1.333,
+      "home_factor": 0.85
+    },
+    "ALG U20": {
+      "goals_per_team": 1.914,
+      "home_factor": 1.25
+    },
+    "Bangladesh Federation Cup": {
+      "goals_per_team": 1.893,
+      "home_factor": 0.85
+    },
     "Trinidad and Tobago Pro League": {
       "goals_per_team": 1.111,
       "home_factor": 0.85
-    },
-    "Jamaica Premier League": {
-      "goals_per_team": 1.781,
-      "home_factor": 1.25
     },
     "India U21 DL": {
       "goals_per_team": 1.673,
@@ -100716,17 +101028,9 @@
       "goals_per_team": 1.466,
       "home_factor": 0.989
     },
-    "IND DSD": {
-      "goals_per_team": 1.204,
-      "home_factor": 1.167
-    },
     "Ethiopia HL W": {
       "goals_per_team": 1.203,
       "home_factor": 0.978
-    },
-    "Indian Mumbai elite League": {
-      "goals_per_team": 1.5,
-      "home_factor": 0.85
     },
     "Australia A-League": {
       "goals_per_team": 1.386,
@@ -100797,8 +101101,16 @@
       "home_factor": 0.989
     },
     "English Isthmian League One": {
-      "goals_per_team": 2.8,
-      "home_factor": 1.154
+      "goals_per_team": 2.5,
+      "home_factor": 1.105
+    },
+    "Tanzania Federation Cup": {
+      "goals_per_team": 2.375,
+      "home_factor": 1.25
+    },
+    "Rwanda Cup Women": {
+      "goals_per_team": 0.5,
+      "home_factor": 1.08
     },
     "Libyan Premier League": {
       "goals_per_team": 1.118,
@@ -100809,7 +101121,7 @@
       "home_factor": 0.85
     },
     "Nigeria Premier League": {
-      "goals_per_team": 1.615,
+      "goals_per_team": 1.5,
       "home_factor": 1.25
     },
     "Division 1 Féminin": {
@@ -100856,6 +101168,10 @@
       "goals_per_team": 1.423,
       "home_factor": 1.25
     },
+    "English Southern Division One": {
+      "goals_per_team": 0.9,
+      "home_factor": 1.25
+    },
     "Israel B League": {
       "goals_per_team": 1.385,
       "home_factor": 1.25
@@ -100879,10 +101195,6 @@
     "Senegal Ligue 1": {
       "goals_per_team": 0.917,
       "home_factor": 0.85
-    },
-    "Tanzania Azam Sports Federation Cup": {
-      "goals_per_team": 2.0,
-      "home_factor": 1.08
     },
     "Portuguese Primeira Liga": {
       "goals_per_team": 2.3,
@@ -100935,10 +101247,6 @@
     "MAS A2 AL": {
       "goals_per_team": 1.5,
       "home_factor": 1.0
-    },
-    "ALG U20": {
-      "goals_per_team": 1.882,
-      "home_factor": 1.25
     },
     "Maldives Premier League": {
       "goals_per_team": 1.889,
@@ -101011,10 +101319,6 @@
     "Congo Premier League": {
       "goals_per_team": 0.833,
       "home_factor": 0.923
-    },
-    "English Southern Division One": {
-      "goals_per_team": 0.667,
-      "home_factor": 0.85
     },
     "Welsh Cymru Championship": {
       "goals_per_team": 1.731,
@@ -101411,10 +101715,6 @@
     "Aruba Division Di Honor": {
       "goals_per_team": 1.875,
       "home_factor": 0.935
-    },
-    "Bangladesh Federation Cup": {
-      "goals_per_team": 1.864,
-      "home_factor": 0.85
     },
     "Turkey A League": {
       "goals_per_team": 2.5,
