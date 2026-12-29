@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "model": "ConC Poisson v1",
   "historySource": "team_history.json",
-  "generatedAt": "2026-12-29T13:33:55.751053+03:00",
-  "predictionCount": 6,
+  "generatedAt": "2026-12-30T00:45:28.691258+03:00",
+  "predictionCount": 10,
   "fixtures": [
     {
       "fixtureId": null,
@@ -23,36 +23,36 @@
         "awayTeamMatches": 5
       },
       "expectedGoals": {
-        "home": 0.97,
-        "away": 0.81
+        "home": 1.02,
+        "away": 0.8
       },
       "probabilities": {
-        "1": 38.0,
-        "X": 33.0,
-        "2": 29.0,
-        "1X": 71.0,
-        "X2": 62.0,
-        "12": 67.0,
-        "BTTS Yes": 34.4,
-        "BTTS No": 65.6,
-        "Over 1.5": 53.0,
-        "Under 1.5": 47.0,
-        "Over 2.5": 26.3,
-        "Under 2.5": 73.7,
-        "1 + Over 2.5": 13.6,
-        "2 + Over 2.5": 9.9,
-        "1X + Over 2.5": 16.5,
+        "1": 39.7,
+        "X": 32.4,
+        "2": 27.9,
+        "1X": 72.1,
+        "X2": 60.3,
+        "12": 67.6,
+        "BTTS Yes": 35.2,
+        "BTTS No": 64.8,
+        "Over 1.5": 54.3,
+        "Under 1.5": 45.7,
+        "Over 2.5": 27.5,
+        "Under 2.5": 72.5,
+        "1 + Over 2.5": 14.8,
+        "2 + Over 2.5": 9.7,
+        "1X + Over 2.5": 17.7,
         "X2 + Over 2.5": 12.7,
-        "1X + Over 1.5": 37.7,
-        "X2 + Over 1.5": 31.4,
-        "BTTS + Over 2.5": 21.2,
-        "Home win + BTTS": 10.3,
+        "1X + Over 1.5": 39.4,
+        "X2 + Over 1.5": 31.1,
+        "BTTS + Over 2.5": 22.0,
+        "Home win + BTTS": 11.0,
         "Away win + BTTS": 8.0,
-        "1X + BTTS": 26.4,
-        "X2 + BTTS": 24.1
+        "1X + BTTS": 27.2,
+        "X2 + BTTS": 24.2
       },
       "topProbabilityMarket": "Under 2.5",
-      "topProbability": 73.7,
+      "topProbability": 72.5,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -73,20 +73,6 @@
       "fixtureId": null,
       "home": "Mumbai Port Trust",
       "away": "Mumbai Soccer Prodigies",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "RC Arba U20",
-      "away": "ASO Chlef U20",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "WB Meftah U20",
-      "away": "Wifak Medea U20",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -242,8 +228,8 @@
     },
     {
       "fixtureId": null,
-      "home": "CM Batna (W)",
-      "away": "ES Setif (W)",
+      "home": "WB Meftah U20",
+      "away": "Wifak Medea U20",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -263,8 +249,15 @@
     },
     {
       "fixtureId": null,
-      "home": "Mumbai Thunderbolts",
-      "away": "CFCI",
+      "home": "RC Arba U20",
+      "away": "ASO Chlef U20",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Tarun Sangha FC",
+      "away": "Garhwal Diamond",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -284,8 +277,15 @@
     },
     {
       "fixtureId": null,
-      "home": "Tarun Sangha FC",
-      "away": "Garhwal Diamond",
+      "home": "Mumbai Thunderbolts",
+      "away": "CFCI",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "CM Batna (W)",
+      "away": "ES Setif (W)",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -300,13 +300,6 @@
       "fixtureId": null,
       "home": "Masafi Al-Wasat",
       "away": "Masafi Al-Shamal SC",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "ES Ben Aknoun U20",
-      "away": "CR Belouizdad U20",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -328,8 +321,44 @@
       "fixtureId": null,
       "home": "Al Bukayriyah",
       "away": "Al Najma(KSA)",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
+      "status": "model_ready",
+      "model": "ConC Poisson v1",
+      "sample": {
+        "homeTeamMatches": 6,
+        "awayTeamMatches": 5
+      },
+      "expectedGoals": {
+        "home": 2.64,
+        "away": 1.75
+      },
+      "probabilities": {
+        "1": 56.9,
+        "X": 18.2,
+        "2": 24.9,
+        "1X": 75.1,
+        "X2": 43.1,
+        "12": 81.8,
+        "BTTS Yes": 76.8,
+        "BTTS No": 23.2,
+        "Over 1.5": 93.3,
+        "Under 1.5": 6.7,
+        "Over 2.5": 81.4,
+        "Under 2.5": 18.6,
+        "1 + Over 2.5": 49.3,
+        "2 + Over 2.5": 20.8,
+        "1X + Over 2.5": 60.6,
+        "X2 + Over 2.5": 32.1,
+        "1X + Over 1.5": 70.6,
+        "X2 + Over 1.5": 39.7,
+        "BTTS + Over 2.5": 71.1,
+        "Home win + BTTS": 40.8,
+        "Away win + BTTS": 19.0,
+        "1X + BTTS": 57.8,
+        "X2 + BTTS": 36.0
+      },
+      "topProbabilityMarket": "Over 1.5",
+      "topProbability": 93.3,
+      "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
       "fixtureId": null,
@@ -338,40 +367,40 @@
       "status": "model_ready",
       "model": "ConC Poisson v1",
       "sample": {
-        "homeTeamMatches": 6,
-        "awayTeamMatches": 6
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 7
       },
       "expectedGoals": {
-        "home": 1.11,
-        "away": 1.74
+        "home": 1.07,
+        "away": 1.29
       },
       "probabilities": {
-        "1": 24.3,
-        "X": 23.7,
-        "2": 52.0,
-        "1X": 48.0,
-        "X2": 75.7,
-        "12": 76.3,
-        "BTTS Yes": 55.2,
-        "BTTS No": 44.8,
-        "Over 1.5": 77.7,
-        "Under 1.5": 22.3,
-        "Over 2.5": 54.2,
-        "Under 2.5": 45.8,
-        "1 + Over 2.5": 14.3,
-        "2 + Over 2.5": 33.2,
-        "1X + Over 2.5": 21.0,
-        "X2 + Over 2.5": 39.9,
-        "1X + Over 1.5": 35.7,
-        "X2 + Over 1.5": 59.8,
-        "BTTS + Over 2.5": 44.1,
-        "Home win + BTTS": 12.5,
-        "Away win + BTTS": 24.9,
-        "1X + BTTS": 30.4,
-        "X2 + BTTS": 42.8
+        "1": 30.8,
+        "X": 27.7,
+        "2": 41.5,
+        "1X": 58.5,
+        "X2": 69.2,
+        "12": 72.3,
+        "BTTS Yes": 47.7,
+        "BTTS No": 52.3,
+        "Over 1.5": 68.4,
+        "Under 1.5": 31.6,
+        "Over 2.5": 42.1,
+        "Under 2.5": 57.9,
+        "1 + Over 2.5": 15.3,
+        "2 + Over 2.5": 21.5,
+        "1X + Over 2.5": 20.6,
+        "X2 + Over 2.5": 26.8,
+        "1X + Over 1.5": 39.0,
+        "X2 + Over 1.5": 47.7,
+        "BTTS + Over 2.5": 34.7,
+        "Home win + BTTS": 12.7,
+        "Away win + BTTS": 16.7,
+        "1X + BTTS": 31.0,
+        "X2 + BTTS": 35.0
       },
-      "topProbabilityMarket": "Over 1.5",
-      "topProbability": 77.7,
+      "topProbabilityMarket": "12",
+      "topProbability": 72.3,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -381,40 +410,40 @@
       "status": "model_ready",
       "model": "ConC Poisson v1",
       "sample": {
-        "homeTeamMatches": 6,
-        "awayTeamMatches": 5
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 6
       },
       "expectedGoals": {
-        "home": 0.5,
-        "away": 1.16
+        "home": 0.63,
+        "away": 0.82
       },
       "probabilities": {
-        "1": 16.0,
-        "X": 31.8,
-        "2": 52.2,
-        "1X": 47.8,
-        "X2": 84.0,
-        "12": 68.2,
-        "BTTS Yes": 26.9,
-        "BTTS No": 73.1,
-        "Over 1.5": 49.3,
-        "Under 1.5": 50.7,
-        "Over 2.5": 23.1,
-        "Under 2.5": 76.9,
-        "1 + Over 2.5": 4.0,
-        "2 + Over 2.5": 17.4,
-        "1X + Over 2.5": 5.7,
-        "X2 + Over 2.5": 19.1,
-        "1X + Over 1.5": 19.2,
-        "X2 + Over 1.5": 42.9,
-        "BTTS + Over 2.5": 15.9,
-        "Home win + BTTS": 3.6,
-        "Away win + BTTS": 10.6,
-        "1X + BTTS": 16.3,
-        "X2 + BTTS": 23.4
+        "1": 25.8,
+        "X": 37.2,
+        "2": 37.0,
+        "1X": 63.0,
+        "X2": 74.2,
+        "12": 62.8,
+        "BTTS Yes": 26.3,
+        "BTTS No": 73.7,
+        "Over 1.5": 42.7,
+        "Under 1.5": 57.3,
+        "Over 2.5": 18.0,
+        "Under 2.5": 82.0,
+        "1 + Over 2.5": 6.4,
+        "2 + Over 2.5": 9.9,
+        "1X + Over 2.5": 8.0,
+        "X2 + Over 2.5": 11.6,
+        "1X + Over 1.5": 24.9,
+        "X2 + Over 1.5": 31.6,
+        "BTTS + Over 2.5": 14.1,
+        "Home win + BTTS": 5.2,
+        "Away win + BTTS": 7.3,
+        "1X + BTTS": 19.0,
+        "X2 + BTTS": 21.1
       },
-      "topProbabilityMarket": "X2",
-      "topProbability": 84.0,
+      "topProbabilityMarket": "Under 2.5",
+      "topProbability": 82.0,
       "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
@@ -428,8 +457,44 @@
       "fixtureId": null,
       "home": "Mes Shahr Babak FC",
       "away": "Tractor S.C.",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
+      "status": "model_ready",
+      "model": "ConC Poisson v1",
+      "sample": {
+        "homeTeamMatches": 5,
+        "awayTeamMatches": 5
+      },
+      "expectedGoals": {
+        "home": 0.51,
+        "away": 0.94
+      },
+      "probabilities": {
+        "1": 19.4,
+        "X": 36.1,
+        "2": 44.5,
+        "1X": 55.5,
+        "X2": 80.6,
+        "12": 63.9,
+        "BTTS Yes": 24.4,
+        "BTTS No": 75.6,
+        "Over 1.5": 42.5,
+        "Under 1.5": 57.5,
+        "Over 2.5": 17.9,
+        "Under 2.5": 82.1,
+        "1 + Over 2.5": 4.3,
+        "2 + Over 2.5": 12.1,
+        "1X + Over 2.5": 5.7,
+        "X2 + Over 2.5": 13.6,
+        "1X + Over 1.5": 20.1,
+        "X2 + Over 1.5": 35.2,
+        "BTTS + Over 2.5": 13.1,
+        "Home win + BTTS": 3.7,
+        "Away win + BTTS": 8.0,
+        "1X + BTTS": 16.4,
+        "X2 + BTTS": 20.7
+      },
+      "topProbabilityMarket": "Under 2.5",
+      "topProbability": 82.1,
+      "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
       "fixtureId": null,
@@ -475,10 +540,53 @@
     },
     {
       "fixtureId": null,
-      "home": "Kampala City Council FC",
-      "away": "Airtel Kitara FC",
+      "home": "Kagera Sugar",
+      "away": "Pamba Jiji",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Kampala City Council FC",
+      "away": "Airtel Kitara FC",
+      "status": "model_ready",
+      "model": "ConC Poisson v1",
+      "sample": {
+        "homeTeamMatches": 5,
+        "awayTeamMatches": 5
+      },
+      "expectedGoals": {
+        "home": 0.98,
+        "away": 0.47
+      },
+      "probabilities": {
+        "1": 47.2,
+        "X": 35.5,
+        "2": 17.3,
+        "1X": 82.7,
+        "X2": 52.8,
+        "12": 64.5,
+        "BTTS Yes": 23.5,
+        "BTTS No": 76.5,
+        "Over 1.5": 42.6,
+        "Under 1.5": 57.4,
+        "Over 2.5": 18.0,
+        "Under 2.5": 82.0,
+        "1 + Over 2.5": 12.9,
+        "2 + Over 2.5": 3.7,
+        "1X + Over 2.5": 14.3,
+        "X2 + Over 2.5": 5.0,
+        "1X + Over 1.5": 36.4,
+        "X2 + Over 1.5": 18.4,
+        "BTTS + Over 2.5": 12.7,
+        "Home win + BTTS": 8.1,
+        "Away win + BTTS": 3.2,
+        "1X + BTTS": 20.3,
+        "X2 + BTTS": 15.4
+      },
+      "topProbabilityMarket": "1X",
+      "topProbability": 82.7,
+      "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
       "fixtureId": null,
@@ -491,8 +599,44 @@
       "fixtureId": null,
       "home": "Al Shorta Club Al Qadarif",
       "away": "Al Hilal ESC El Fasher",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
+      "status": "model_ready",
+      "model": "ConC Poisson v1",
+      "sample": {
+        "homeTeamMatches": 6,
+        "awayTeamMatches": 5
+      },
+      "expectedGoals": {
+        "home": 1.31,
+        "away": 1.83
+      },
+      "probabilities": {
+        "1": 27.6,
+        "X": 22.9,
+        "2": 49.5,
+        "1X": 50.5,
+        "X2": 72.4,
+        "12": 77.1,
+        "BTTS Yes": 61.4,
+        "BTTS No": 38.6,
+        "Over 1.5": 82.1,
+        "Under 1.5": 17.9,
+        "Over 2.5": 60.8,
+        "Under 2.5": 39.2,
+        "1 + Over 2.5": 18.2,
+        "2 + Over 2.5": 34.4,
+        "1X + Over 2.5": 26.4,
+        "X2 + Over 2.5": 42.6,
+        "1X + Over 1.5": 40.5,
+        "X2 + Over 1.5": 60.2,
+        "BTTS + Over 2.5": 51.0,
+        "Home win + BTTS": 15.9,
+        "Away win + BTTS": 27.0,
+        "1X + BTTS": 34.4,
+        "X2 + BTTS": 45.5
+      },
+      "topProbabilityMarket": "Over 1.5",
+      "topProbability": 82.1,
+      "disclaimer": "Model estimate, not a guarantee. Probabilities are not value assessments; odds are required for value."
     },
     {
       "fixtureId": null,
@@ -587,13 +731,6 @@
     },
     {
       "fixtureId": null,
-      "home": "WA Mostaganem",
-      "away": "Harrach",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "RC Kouba",
       "away": "GC Mascara",
       "status": "insufficient_history",
@@ -610,6 +747,13 @@
       "fixtureId": null,
       "home": "Al-Nasr(OMA)",
       "away": "Smail",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "ES Ben Aknoun U20",
+      "away": "CR Belouizdad U20",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -652,13 +796,6 @@
       "fixtureId": null,
       "home": "Bahla SC",
       "away": "Al-Msnaa",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
-      "home": "Kagera Sugar",
-      "away": "Pamba Jiji",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -806,6 +943,13 @@
       "fixtureId": null,
       "home": "Tottenham Hotspur",
       "away": "Brighton Hove Albion",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Sheffield Wednesday",
+      "away": "Mansfield Town",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
@@ -979,13 +1123,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Sheffield Wednesday",
-      "away": "Mansfield Town",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Stockport County",
       "away": "Huddersfield Town",
       "status": "insufficient_history",
@@ -1098,13 +1235,6 @@
     },
     {
       "fixtureId": null,
-      "home": "Civil Service Strollers FC",
-      "away": "Dunipace FC",
-      "status": "insufficient_history",
-      "message": "At least five recent scored results per team are required. No prediction published."
-    },
-    {
-      "fixtureId": null,
       "home": "Dollingstown",
       "away": "Lisburn Distillery",
       "status": "insufficient_history",
@@ -1114,6 +1244,13 @@
       "fixtureId": null,
       "home": "Leverstock Green",
       "away": "Welwyn Garden City",
+      "status": "insufficient_history",
+      "message": "At least five recent scored results per team are required. No prediction published."
+    },
+    {
+      "fixtureId": null,
+      "home": "Civil Service Strollers FC",
+      "away": "Dunipace FC",
       "status": "insufficient_history",
       "message": "At least five recent scored results per team are required. No prediction published."
     },
